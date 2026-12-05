@@ -10834,12 +10834,12 @@
     "chat_id": "",
     "message_id": null
   },
-  "last_run_utc": "2026-12-05T20:51:13.763935+00:00",
+  "last_run_utc": "2026-12-05T22:05:50.077066+00:00",
   "last_run_stats": {
     "api_calls": 84,
-    "candles": 41873,
-    "breakouts": 19201,
-    "changes": 5798,
+    "candles": 0,
+    "breakouts": 0,
+    "changes": 0,
     "conflicts": 0
   }
 }
