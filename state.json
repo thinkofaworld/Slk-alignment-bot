@@ -10831,10 +10831,10 @@
     }
   },
   "telegram": {
-    "chat_id": "",
-    "message_id": null
+    "chat_id": "6772573807",
+    "message_id": 4
   },
-  "last_run_utc": "2026-12-05T22:05:50.077066+00:00",
+  "last_run_utc": "2026-12-05T22:29:42.087747+00:00",
   "last_run_stats": {
     "api_calls": 84,
     "candles": 0,
