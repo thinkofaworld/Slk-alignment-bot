@@ -38,7 +38,10 @@ jobs:
           if [ -f state.json ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git pull --rebase origin main
             git add state.json
             git diff --cached --quiet || git commit -m "Update bot state"
+            git push origin HEAD:main
+          fite"
             git push
           fi
