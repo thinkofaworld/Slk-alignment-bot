@@ -14,19 +14,26 @@ API_KEY = os.environ["TWELVE_DATA_API_KEY"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CONFIGURED_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
+# 28 unique forex pairs, using standard market quote conventions.
+# The old USD/GBP becomes GBP/USD; USD/AUD becomes AUD/USD;
+# and JPY/CHF becomes CHF/JPY.
 PAIRS = [
-    "EUR/USD", "EUR/GBP", "EUR/AUD", "EUR/CAD", "EUR/JPY", "EUR/CHF",
-    "USD/GBP", "USD/AUD", "USD/CAD", "USD/JPY", "USD/CHF",
-    "GBP/AUD", "GBP/CAD", "GBP/JPY", "GBP/CHF",
-    "AUD/CAD", "AUD/JPY", "AUD/CHF", "CAD/JPY", "CAD/CHF", "JPY/CHF",
+    "EUR/USD", "EUR/GBP", "EUR/AUD", "EUR/CAD", "EUR/JPY", "EUR/CHF", "EUR/NZD",
+    "GBP/USD", "GBP/AUD", "GBP/CAD", "GBP/JPY", "GBP/CHF", "GBP/NZD",
+    "AUD/USD", "AUD/CAD", "AUD/JPY", "AUD/CHF", "AUD/NZD",
+    "NZD/USD", "NZD/CAD", "NZD/JPY", "NZD/CHF",
+    "USD/CAD", "USD/JPY", "USD/CHF",
+    "CAD/JPY", "CAD/CHF",
+    "CHF/JPY",
 ]
+
 TIMEFRAMES = {
     "M": ("1month", "month"),
     "W": ("1week", "week"),
     "D": ("1day", "day"),
     "H4": ("4h", "4h"),
 }
-ARROWS = {"BULLISH": "🟢", "BEARISH": "🔴", None: "⚪"}
+ARROWS = {"BULLISH": "↑", "BEARISH": "↓", None: "—"}
 REQUEST_DELAY = 7.6
 _last_request = None
 
@@ -170,8 +177,8 @@ def process_candle(candle, previous, active_levels, direction):
     if new_level is not None:
         remaining.append(new_level)
 
-    # If both directions break on one candle, direction is ambiguous.
-    # Consume the broken levels but retain the previously stored direction.
+    # If both directions break on one candle, retain the prior direction
+    # rather than allowing the order of levels in the list to decide.
     unique_directions = set(breakout_directions)
     conflict = len(unique_directions) > 1
     changed = False
@@ -250,20 +257,63 @@ def discover_chat_id():
 
 
 def dashboard(state):
-    lines = [
-        "<b>FOREX BREAKOUT ALIGNMENT</b>",
-        "<i>Latest completed candles · UTC</i>",
-        "",
-        "<code>PAIR      M   W   D   H4</code>",
-    ]
+    """Build a Telegram dashboard grouped by multi-timeframe alignment."""
+    groups = {
+        "4TF BUYS": [],
+        "4TF SELLS": [],
+        "3TF BUYS": [],
+        "3TF SELLS": [],
+        "OTHER ALIGNMENTS": [],
+    }
+
     for pair in PAIRS:
         pair_state = state["pairs"].get(pair, {})
-        marks = [
-            ARROWS.get(pair_state.get(tf, {}).get("direction"), "⚪")
+        directions = [
+            pair_state.get(tf, {}).get("direction")
             for tf in TIMEFRAMES
         ]
-        lines.append(f"<code>{pair:<8}  {'  '.join(marks)}</code>")
-    lines += ["", "🟢 Bullish   🔴 Bearish   ⚪ Not established"]
+        bullish = directions.count("BULLISH")
+        bearish = directions.count("BEARISH")
+
+        if bullish == 4:
+            group = "4TF BUYS"
+        elif bearish == 4:
+            group = "4TF SELLS"
+        elif bullish == 3 and bearish == 1:
+            group = "3TF BUYS"
+        elif bearish == 3 and bullish == 1:
+            group = "3TF SELLS"
+        else:
+            group = "OTHER ALIGNMENTS"
+
+        arrows = " ".join(ARROWS.get(direction, "—") for direction in directions)
+        groups[group].append(f"{pair:<7}  {arrows}")
+
+    last_update = state.get("last_run_utc")
+    if last_update:
+        try:
+            updated_at = parse_dt(last_update).strftime("%d %b %Y %H:%M UTC")
+        except (TypeError, ValueError):
+            updated_at = "Unavailable"
+    else:
+        updated_at = "Not available"
+
+    lines = [
+        "<b>FOREX BREAKOUT ALIGNMENT</b>",
+        f"<i>Last updated: {updated_at}</i>",
+        "<i>Timeframes: M  W  D  H4</i>",
+        "",
+    ]
+
+    for heading, entries in groups.items():
+        lines.append(f"<b>{heading} ({len(entries)})</b>")
+        if entries:
+            lines.extend(f"<code>{entry}</code>" for entry in entries)
+        else:
+            lines.append("<i>None</i>")
+        lines.append("")
+
+    lines.append("↑ Bullish   ↓ Bearish   — Not established")
     return "\n".join(lines)
 
 
@@ -310,16 +360,18 @@ def publish_dashboard(state):
 
 def main():
     state = load_state()
-    stats_total = {"api_calls": 0, "candles": 0, "breakouts": 0,
-                   "changes": 0, "conflicts": 0}
+    stats_total = {
+        "api_calls": 0, "candles": 0, "breakouts": 0,
+        "changes": 0, "conflicts": 0,
+    }
 
     for pair in PAIRS:
         pair_state = state["pairs"].setdefault(pair, {})
         for label, (interval, kind) in TIMEFRAMES.items():
             existing = pair_state.get(label)
 
-            # Scan H4 every scheduled run. Only fetch M/W/D after a candle
-            # boundary has passed; their state remains unchanged otherwise.
+            # H4 is checked every scheduled run. M/W/D are fetched when
+            # their latest stored candle should have closed.
             if label != "H4" and not timeframe_due(existing, kind):
                 continue
 
@@ -353,4 +405,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
