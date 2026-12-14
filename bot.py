@@ -14,7 +14,7 @@ from av_engine import process_candles
 # Data providers
 # ---------------------------------------------------------------------------
 TWELVE_DATA_URL = "https://api.twelvedata.com/time_series"
-BYBIT_KLINE_URL = "https://api.bybit.com/v5/market/kline"
+BINANCE_FUTURES_KLINE_URL = "https://fapi.binance.com/fapi/v1/klines"
 TG_URL = "https://api.telegram.org/bot{}/{}"
 STATE_FILE = Path("state.json")
 
@@ -22,8 +22,8 @@ TWELVE_DATA_KEY = os.environ["TWELVE_DATA_API_KEY"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CONFIGURED_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
-# Public Bybit market-data endpoints do not require an API key.
-# A Bybit API key is deliberately not used by this read-only scanner.
+# Binance USDⓈ-M public market-data endpoints do not require an API key.
+# This scanner only reads candles; it does not place trades.
 
 # ---------------------------------------------------------------------------
 # Market configuration
@@ -59,7 +59,7 @@ FOREX = {
     "CHF/JPY": "CHF/JPY",
 }
 
-# Linear USDT perpetual markets on Bybit.
+# USDⓈ-M USDT perpetual markets on Binance Futures.
 CRYPTO = {
     "BTC/USDT": "BTCUSDT",
     "ETH/USDT": "ETHUSDT",
@@ -73,25 +73,19 @@ CRYPTO = {
     "LTC/USDT": "LTCUSDT",
 }
 
-# Bybit USDT perpetual oil contracts:
-# BZUSDT tracks Brent crude (UKOIL counterpart); CLUSDT tracks WTI (USOIL).
-ENERGY = {
-    "UKOIL": "BZUSDT",
-    "USOIL": "CLUSDT",
-}
+# Oil symbols are intentionally disabled until a verified free candle source is configured.
+ENERGY = {}
 
 TIMEFRAMES = {
-    "M": {"twelve": ("1month", "month"), "bybit": ("M", "month")},
-    "W": {"twelve": ("1week", "week"), "bybit": ("W", "week")},
-    "D": {"twelve": ("1day", "day"), "bybit": ("D", "day")},
-    "H4": {"twelve": ("4h", "4h"), "bybit": ("240", "4h")},
+    "M": {"twelve": ("1month", "month"), "binance": ("1M", "month")},
+    "W": {"twelve": ("1week", "week"), "binance": ("1w", "week")},
+    "D": {"twelve": ("1day", "day"), "binance": ("1d", "day")},
+    "H4": {"twelve": ("4h", "4h"), "binance": ("4h", "4h")},
 }
 
 ARROWS = {"BULLISH": "↑", "BEARISH": "↓", None: "—"}
 TWELVE_DATA_DELAY = 7.6
-BYBIT_DELAY = 0.12
 _last_twelve_request = None
-_last_bybit_request = None
 MAX_EVENT_LOG = 300
 
 
@@ -135,14 +129,6 @@ def pace_twelve_data():
             time.sleep(wait)
     _last_twelve_request = time.monotonic()
 
-
-def pace_bybit():
-    global _last_bybit_request
-    if _last_bybit_request is not None:
-        wait = BYBIT_DELAY - (time.monotonic() - _last_bybit_request)
-        if wait > 0:
-            time.sleep(wait)
-    _last_bybit_request = time.monotonic()
 
 
 # ---------------------------------------------------------------------------
@@ -216,33 +202,21 @@ def fetch_twelve_data_candles(symbol, interval, kind, outputsize=500):
     return sorted(candles, key=lambda c: c["datetime"])
 
 
-def fetch_bybit_candles(symbol, interval, kind, category="linear", limit=500):
-    """
-    Fetch Bybit public klines. No API key/signature is needed.
-    Bybit returns rows newest-first; normalize to chronological UTC candles.
-    """
-    pace_bybit()
-    params = {
-        "category": category,
-        "symbol": symbol,
-        "interval": interval,
-        "limit": limit,
-    }
-    response = requests.get(BYBIT_KLINE_URL, params=params, timeout=30)
+def fetch_binance_candles(symbol, interval, kind, limit=500):
+    """Fetch public Binance USDⓈ-M futures klines, normalized to UTC."""
+    params = {"symbol": symbol, "interval": interval, "limit": limit}
+    response = requests.get(
+        BINANCE_FUTURES_KLINE_URL, params=params, timeout=30
+    )
     response.raise_for_status()
     payload = response.json()
+    if not isinstance(payload, list):
+        raise RuntimeError(f"Binance error ({symbol}, {interval}): {payload}")
 
-    if payload.get("retCode") != 0:
-        raise RuntimeError(
-            f"Bybit error ({symbol}, {interval}): "
-            f"{payload.get('retCode')} {payload.get('retMsg')}"
-        )
-
-    rows = payload.get("result", {}).get("list", [])
     now = now_utc()
     candles = []
-
-    for row in rows:
+    for row in payload:
+        # Binance kline: [open time, open, high, low, close, ...]
         start = datetime.fromtimestamp(int(row[0]) / 1000, tz=timezone.utc)
         if candle_end(start, kind) > now:
             continue
@@ -254,7 +228,7 @@ def fetch_bybit_candles(symbol, interval, kind, category="linear", limit=500):
             "close": float(row[4]),
         })
 
-    return sorted(candles, key=lambda c: c["datetime"])
+    return sorted(candles, key=lambda candle: candle["datetime"])
 
 
 # ---------------------------------------------------------------------------
@@ -460,17 +434,28 @@ def publish_rejection_alerts(state):
 
 
 def alignment_group(directions):
-    bullish = directions.count("BULLISH")
-    bearish = directions.count("BEARISH")
-    if bullish == 4:
+    """Classify only four-way or consecutive three-timeframe alignment.
+
+    Timeframe order is M, W, D, H4. Valid 3TF windows are M/W/D and
+    W/D/H4; a scattered 3-of-4 match is not a 3TF alignment.
+    """
+    if len(directions) != 4:
+        return "OTHER ALIGNMENTS"
+
+    if all(direction == "BULLISH" for direction in directions):
         return "4TF BUYS"
-    if bearish == 4:
+    if all(direction == "BEARISH" for direction in directions):
         return "4TF SELLS"
-    if bullish == 3 and bearish == 1:
-        return "3TF BUYS"
-    if bearish == 3 and bullish == 1:
-        return "3TF SELLS"
+
+    windows = (directions[0:3], directions[1:4])
+    for window in windows:
+        if all(direction == "BULLISH" for direction in window):
+            return "3TF BUYS"
+        if all(direction == "BEARISH" for direction in window):
+            return "3TF SELLS"
+
     return "OTHER ALIGNMENTS"
+
 
 
 def dashboard(state):
@@ -484,8 +469,7 @@ def dashboard(state):
 
     market_sections = [
         ("FOREX", state.get("pairs", {}), FOREX),
-        ("CRYPTO · BYBIT USDT PERPETUALS", state.get("crypto", {}), CRYPTO),
-        ("ENERGY · BYBIT USDT PERPETUALS", state.get("energy", {}), ENERGY),
+        ("CRYPTO · BINANCE USDⓈ-M PERPETUALS", state.get("crypto", {}), CRYPTO),
     ]
 
     for section_name, stored_markets, configured_markets in market_sections:
@@ -528,6 +512,7 @@ def dashboard(state):
         lines.append("")
 
     lines.append("↑ Bullish   ↓ Bearish   — Not established")
+    lines.append("<i>Oil markets are temporarily excluded pending a verified free data source.</i>")
 
     errors = state.get("scan_errors", [])
     if errors:
@@ -595,7 +580,7 @@ def scan_market_group(state, state_key, markets, provider, stats_total, errors):
             if provider == "twelve":
                 interval, kind = provider_config["twelve"]
             else:
-                interval, kind = provider_config["bybit"]
+                interval, kind = provider_config["binance"]
 
             if timeframe != "H4" and not timeframe_due(existing, kind):
                 continue
@@ -607,11 +592,10 @@ def scan_market_group(state, state_key, markets, provider, stats_total, errors):
                     )
                     stats_total["twelve_data_calls"] += 1
                 else:
-                    candles = fetch_bybit_candles(
-                        provider_symbol, interval, kind,
-                        category="linear", limit=500
+                    candles = fetch_binance_candles(
+                        provider_symbol, interval, kind, limit=500
                     )
-                    stats_total["bybit_calls"] += 1
+                    stats_total["binance_calls"] += 1
 
                 updated, stats = update_instrument(
                     existing, candles, display_name, timeframe, state
@@ -642,7 +626,7 @@ def main():
     state = load_state()
     stats_total = {
         "twelve_data_calls": 0,
-        "bybit_calls": 0,
+        "binance_calls": 0,
         "candles": 0,
         "breakouts": 0,
         "rejections": 0,
@@ -651,15 +635,12 @@ def main():
     }
     errors = []
 
-    # Forex remains on Twelve Data; Bybit handles crypto and oil.
+    # Forex remains on Twelve Data; Binance USDⓈ-M handles crypto. Oil is disabled.
     scan_market_group(
         state, "pairs", FOREX, "twelve", stats_total, errors
     )
     scan_market_group(
-        state, "crypto", CRYPTO, "bybit", stats_total, errors
-    )
-    scan_market_group(
-        state, "energy", ENERGY, "bybit", stats_total, errors
+        state, "crypto", CRYPTO, "binance", stats_total, errors
     )
 
     state["last_run_utc"] = dt_text(now_utc())
