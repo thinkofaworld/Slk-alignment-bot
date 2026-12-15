@@ -58098,14 +58098,14 @@
     "chat_id": "6772573807",
     "message_id": 4
   },
-  "last_run_utc": "2026-12-15T09:02:33.667909+00:00",
+  "last_run_utc": "2026-12-15T09:38:16.796320+00:00",
   "last_run_stats": {
     "twelve_data_calls": 112,
     "weex_calls": 40,
-    "candles": 11956,
-    "breakouts": 30107,
-    "rejections": 33394,
-    "changes": 4119,
+    "candles": 0,
+    "breakouts": 0,
+    "rejections": 0,
+    "changes": 0,
     "conflicts": 0
   },
   "crypto": {
@@ -62014,7 +62014,6 @@
       "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-14T08:00:00+00:00:39.18|2026-12-15T04:00:00+00:00"
     }
   ],
-  "pending_rejection_alerts": [],
   "scan_errors": [],
   "crypto_weex": {
     "BTC/USDT": {
@@ -183437,5 +183436,6 @@
         }
       }
     }
-  }
+  },
+  "pending_bias_changes": []
 }
