@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020"><meta name="description" content="SLK Breakout Alignment market dashboard">
+<title>SLK | Breakout Alignment</title>
+<style>
+:root{color-scheme:dark;--bg:#080d19;--panel:#111a2b;--panel2:#0d1525;--line:#23314a;--muted:#8ea0ba;--text:#edf3ff;--green:#39d69a;--red:#ff7185;--blue:#82aaff;--amber:#f4c66a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% -10%,#18294b 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:28px 18px 56px}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.title{font-size:clamp(27px,5vw,42px);line-height:1.08;margin:7px 0}.sub{color:var(--muted);margin:8px 0}.status{border:1px solid var(--line);background:#111a2bcc;border-radius:13px;padding:10px 14px;color:var(--muted);font-size:12px}.status strong{color:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:25px 0}.stat,.panel{background:linear-gradient(145deg,#131e32,#0d1525);border:1px solid var(--line);border-radius:16px}.stat{padding:15px}.stat small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.stat b{display:block;font-size:25px;margin-top:5px;font-variant-numeric:tabular-nums}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}.tabs{display:flex;gap:6px;padding:4px;background:var(--panel2);border:1px solid var(--line);border-radius:12px}.tab,.filter{border:0;border-radius:8px;padding:9px 13px;background:transparent;color:var(--muted);font-weight:700;cursor:pointer}.tab.active{background:#263b5d;color:white}.search{flex:1;min-width:180px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:11px 13px;color:var(--text);font:inherit}.select{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--text)}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.group{overflow:hidden}.group-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}.group-head h2{font-size:13px;letter-spacing:.08em;margin:0}.count{font-size:12px;color:var(--muted);background:#1b2940;padding:3px 9px;border-radius:20px}.tf-head,.market{display:grid;grid-template-columns:minmax(90px,1fr) repeat(4,38px);align-items:center;gap:7px;padding:9px 15px}.tf-head{color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.08em;text-align:center;background:#0b1424;border-bottom:1px solid var(--line)}.tf-head span:first-child{text-align:left}.market{padding-top:10px;padding-bottom:10px;border-bottom:1px solid #1d2a40;font-variant-numeric:tabular-nums}.market:last-child{border-bottom:0}.symbol{font-weight:750;letter-spacing:.02em}.tf{font-size:12px;color:var(--muted);text-align:center}.arrow{font-size:17px;font-weight:900;text-align:center;border-radius:7px;padding:3px 0;background:#172238}.bull{color:var(--green)}.bear{color:var(--red)}.none{color:#65758d}.group-empty{padding:18px;color:var(--muted);font-size:13px}.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px;padding:14px 2px}.foot{color:var(--muted);font-size:12px;margin-top:24px;border-top:1px solid var(--line);padding-top:16px}.error{padding:18px;border:1px solid #75404c;background:#2b1720;border-radius:12px;color:#ffc1cb}.hidden{display:none!important}
+@media(max-width:720px){
+ body{font-size:14px;background:var(--bg)}
+ .wrap{padding:18px 11px 30px;max-width:560px}
+ .top{display:block}
+ .eyebrow{font-size:10px}
+ .title{font-size:29px;margin:5px 0}
+ .sub{font-size:12px;margin:5px 0 12px}
+ .status{display:block;width:100%;padding:9px 11px;border-radius:10px;font-size:11px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+ .stat{padding:11px 12px;border-radius:12px}
+ .stat small{font-size:9px;letter-spacing:.08em}
+ .stat b{font-size:22px;margin-top:2px}
+ .controls{display:grid;grid-template-columns:1fr;gap:8px;margin:14px 0 10px}
+ .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:3px;padding:3px;border-radius:11px}
+ .tab{padding:10px 4px;font-size:12px;white-space:nowrap}
+ .search,.select{width:100%;min-width:0;min-height:44px;font-size:14px;border-radius:10px}
+ .groups{grid-template-columns:1fr;gap:10px}
+ .group{border-radius:13px}
+ .group-head{padding:12px 13px}
+ .group-head h2{font-size:12px}
+ .tf-head,.market{grid-template-columns:minmax(0,1fr) repeat(4,minmax(31px,38px));gap:5px;padding-left:11px;padding-right:11px}
+ .tf-head{font-size:9px;padding-top:8px;padding-bottom:8px}
+ .market{padding-top:10px;padding-bottom:10px}
+ .symbol{font-size:13px;white-space:nowrap}
+ .arrow{font-size:17px;padding:4px 0;border-radius:6px}
+ .count{font-size:11px}
+ .legend{gap:9px 13px;font-size:11px;padding:12px 2px}
+ .foot{font-size:11px;margin-top:16px;padding-top:12px}
+}
+@media(max-width:360px){
+ .wrap{padding-left:8px;padding-right:8px}
+ .tf-head,.market{grid-template-columns:minmax(0,1fr) repeat(4,30px);gap:4px;padding-left:9px;padding-right:9px}
+ .symbol{font-size:12px}
+ .arrow{font-size:16px}
+ .tab{font-size:11px}
+}
+@media(min-width:721px) and (max-width:900px){.groups{grid-template-columns:1fr}.wrap{padding-left:16px;padding-right:16px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div><div class="eyebrow">SLK market intelligence</div><h1 class="title">Breakout Alignment</h1><p class="sub">Multi-timeframe directional bias · Forex &amp; Crypto</p></div><div class="status" id="status">Connecting to latest snapshot…</div></header>
+<section class="stats"><div class="stat"><small>Markets tracked</small><b id="total">—</b></div><div class="stat"><small>4TF bullish</small><b class="bull" id="bull">—</b></div><div class="stat"><small>4TF bearish</small><b class="bear" id="bear">—</b></div><div class="stat"><small>Scan warnings</small><b id="warnings">—</b></div></section>
+<div class="controls"><div class="tabs"><button class="tab active" data-type="ALL">All markets</button><button class="tab" data-type="FOREX">Forex</button><button class="tab" data-type="CRYPTO">Crypto</button></div><input class="search" id="search" placeholder="Search pair, e.g. EUR/USD" autocomplete="off"><select class="select" id="category"><option value="ALL">All alignments</option><option>4TF BUYS</option><option>4TF SELLS</option><option>3TF BUYS</option><option>3TF SELLS</option><option>OTHER ALIGNMENTS</option></select></div>
+<div class="legend"><span><b class="bull">↑</b> Bullish</span><span><b class="bear">↓</b> Bearish</span><span><b class="none">—</b> Not established</span><span>Columns: M · W · D · H4</span></div>
+<div id="groups" class="groups"><div class="panel group-empty">Loading market data…</div></div>
+<footer class="foot"><div id="note">Oil markets are temporarily excluded pending a verified free data source.</div><div style="margin-top:7px">Display-only dashboard. Data refreshes after the scheduled market scan.</div></footer>
+</main>
+<script>
+const ORDER=['4TF BUYS','4TF SELLS','3TF BUYS','3TF SELLS','OTHER ALIGNMENTS'];let data=null,marketType='ALL';
+const $=id=>document.getElementById(id);
+function directionClass(v){return v==='BULLISH'?'bull':v==='BEARISH'?'bear':'none'}
+function arrow(v){return v==='BULLISH'?'↑':v==='BEARISH'?'↓':'—'}
+function render(){if(!data)return;const q=$('search').value.trim().toUpperCase(),cat=$('category').value;const filtered=data.markets.filter(m=>(marketType==='ALL'||m.type===marketType)&&m.symbol.toUpperCase().includes(q)&&(cat==='ALL'||m.category===cat));$('groups').innerHTML='';for(const group of ORDER){const rows=filtered.filter(m=>m.category===group);const card=document.createElement('section');card.className='panel group';const head=document.createElement('div');head.className='group-head';const h=document.createElement('h2');h.textContent=group;const count=document.createElement('span');count.className='count';count.textContent=rows.length;head.append(h,count);card.append(head);const tfHead=document.createElement('div');tfHead.className='tf-head';['PAIR','M','W','D','H4'].forEach((label)=>{const cell=document.createElement('span');cell.textContent=label;tfHead.append(cell)});card.append(tfHead);if(!rows.length){const empty=document.createElement('div');empty.className='group-empty';empty.textContent='No markets in this group';card.append(empty)}else{for(const m of rows){const row=document.createElement('div');row.className='market';const name=document.createElement('div');name.className='symbol';name.textContent=m.symbol;row.append(name);m.directions.forEach((d,i)=>{const cell=document.createElement('div');cell.className='arrow '+directionClass(d);cell.textContent=arrow(d);cell.title=['Monthly','Weekly','Daily','4-hour'][i]+': '+(d||'Not established');row.append(cell)});card.append(row)}}$('groups').append(card)}if(!filtered.length){$('groups').innerHTML='<div class="panel group-empty">No matching markets. Try another search or filter.</div>'}}
+async function load(){try{const r=await fetch('./dashboard_data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('Snapshot not available yet');data=await r.json();$('total').textContent=data.counts.markets;$('bull').textContent=data.counts.bullish_4tf;$('bear').textContent=data.counts.bearish_4tf;$('warnings').textContent=data.scan_warnings;const stamp=data.last_updated?new Date(data.last_updated).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'})+' UTC':'No scan yet';$('status').innerHTML='<strong>● Latest snapshot</strong><br>Updated '+stamp;$('note').textContent=data.note||'';render()}catch(e){$('groups').innerHTML='<div class="error">'+e.message+'. The dashboard will retry automatically after the next successful publication.</div>';$('status').textContent='Waiting for first publication'}}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');marketType=b.dataset.type;render()}));$('search').addEventListener('input',render);$('category').addEventListener('change',render);load();setInterval(load,60000);
+</script></body></html>
