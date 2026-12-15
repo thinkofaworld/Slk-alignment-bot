@@ -58458,14 +58458,14 @@
     "chat_id": "6772573807",
     "message_id": 4
   },
-  "last_run_utc": "2026-12-15T17:27:27.347084+00:00",
+  "last_run_utc": "2026-12-15T21:12:29.939629+00:00",
   "last_run_stats": {
-    "twelve_data_calls": 3,
+    "twelve_data_calls": 0,
     "weex_calls": 40,
     "candles": 10,
-    "breakouts": 7,
-    "rejections": 25,
-    "changes": 2,
+    "breakouts": 31,
+    "rejections": 16,
+    "changes": 5,
     "conflicts": 0
   },
   "crypto": {
@@ -58485,596 +58485,6 @@
     "USOIL": {}
   },
   "recent_events": [
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "A:2026-12-09T20:00:00+00:00:35.87",
-      "level_type": "A",
-      "level": 35.87,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-09T20:00:00+00:00",
-      "datetime": "2026-12-10T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-09T20:00:00+00:00:35.87|2026-12-10T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-12-10T00:00:00+00:00:35.47",
-      "level_type": "V",
-      "level": 35.47,
-      "direction": "BUY",
-      "formed_at": "2026-12-10T00:00:00+00:00",
-      "datetime": "2026-12-10T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-10T00:00:00+00:00:35.47|2026-12-10T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-12-10T08:00:00+00:00:35.49",
-      "level_type": "V",
-      "level": 35.49,
-      "direction": "BUY",
-      "formed_at": "2026-12-10T08:00:00+00:00",
-      "datetime": "2026-12-10T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-10T08:00:00+00:00:35.49|2026-12-10T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-08T08:00:00+00:00:35.8",
-      "level_type": "A",
-      "level": 35.8,
-      "direction": "BUY",
-      "formed_at": "2026-12-08T08:00:00+00:00",
-      "datetime": "2026-12-10T20:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-08T08:00:00+00:00:35.8|2026-12-10T20:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-09T20:00:00+00:00:35.87",
-      "level_type": "A",
-      "level": 35.87,
-      "direction": "BUY",
-      "formed_at": "2026-12-09T20:00:00+00:00",
-      "datetime": "2026-12-10T20:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-09T20:00:00+00:00:35.87|2026-12-10T20:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-10T04:00:00+00:00:36.17",
-      "level_type": "A",
-      "level": 36.17,
-      "direction": "SELL",
-      "formed_at": "2026-12-10T04:00:00+00:00",
-      "datetime": "2026-12-10T20:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-10T04:00:00+00:00:36.17|2026-12-10T20:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-09T12:00:00+00:00:36.5",
-      "level_type": "A",
-      "level": 36.5,
-      "direction": "SELL",
-      "formed_at": "2026-12-09T12:00:00+00:00",
-      "datetime": "2026-12-11T00:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-09T12:00:00+00:00:36.5|2026-12-11T00:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-09T20:00:00+00:00:35.87",
-      "level_type": "A",
-      "level": 35.87,
-      "direction": "BUY",
-      "formed_at": "2026-12-09T20:00:00+00:00",
-      "datetime": "2026-12-11T00:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-09T20:00:00+00:00:35.87|2026-12-11T00:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "A:2026-12-10T04:00:00+00:00:36.17",
-      "level_type": "A",
-      "level": 36.17,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-10T04:00:00+00:00",
-      "datetime": "2026-12-11T00:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-10T04:00:00+00:00:36.17|2026-12-11T00:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-09T12:00:00+00:00:36.5",
-      "level_type": "A",
-      "level": 36.5,
-      "direction": "SELL",
-      "formed_at": "2026-12-09T12:00:00+00:00",
-      "datetime": "2026-12-11T04:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-09T12:00:00+00:00:36.5|2026-12-11T04:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-10T04:00:00+00:00:36.17",
-      "level_type": "A",
-      "level": 36.17,
-      "direction": "BUY",
-      "formed_at": "2026-12-10T04:00:00+00:00",
-      "datetime": "2026-12-11T04:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-10T04:00:00+00:00:36.17|2026-12-11T04:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-09T12:00:00+00:00:36.5",
-      "level_type": "A",
-      "level": 36.5,
-      "direction": "SELL",
-      "formed_at": "2026-12-09T12:00:00+00:00",
-      "datetime": "2026-12-11T08:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-09T12:00:00+00:00:36.5|2026-12-11T08:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-10T04:00:00+00:00:36.17",
-      "level_type": "A",
-      "level": 36.17,
-      "direction": "BUY",
-      "formed_at": "2026-12-10T04:00:00+00:00",
-      "datetime": "2026-12-11T08:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-10T04:00:00+00:00:36.17|2026-12-11T08:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "A:2026-12-11T00:00:00+00:00:36.45",
-      "level_type": "A",
-      "level": 36.45,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-11T00:00:00+00:00",
-      "datetime": "2026-12-11T08:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-11T00:00:00+00:00:36.45|2026-12-11T08:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "A:2026-12-09T12:00:00+00:00:36.5",
-      "level_type": "A",
-      "level": 36.5,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-09T12:00:00+00:00",
-      "datetime": "2026-12-11T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-09T12:00:00+00:00:36.5|2026-12-11T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-11T00:00:00+00:00:36.45",
-      "level_type": "A",
-      "level": 36.45,
-      "direction": "BUY",
-      "formed_at": "2026-12-11T00:00:00+00:00",
-      "datetime": "2026-12-11T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-11T00:00:00+00:00:36.45|2026-12-11T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-20T12:00:00+00:00:39.89",
-      "level_type": "V",
-      "level": 39.89,
-      "direction": "SELL",
-      "formed_at": "2026-11-20T12:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-20T12:00:00+00:00:39.89|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-20T20:00:00+00:00:40.6",
-      "level_type": "A",
-      "level": 40.6,
-      "direction": "SELL",
-      "formed_at": "2026-11-20T20:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-20T20:00:00+00:00:40.6|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-21T00:00:00+00:00:38.72",
-      "level_type": "V",
-      "level": 38.72,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-11-21T00:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-21T00:00:00+00:00:38.72|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-21T16:00:00+00:00:40.11",
-      "level_type": "A",
-      "level": 40.11,
-      "direction": "SELL",
-      "formed_at": "2026-11-21T16:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-21T16:00:00+00:00:40.11|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-22T04:00:00+00:00:39.02",
-      "level_type": "V",
-      "level": 39.02,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-11-22T04:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-22T04:00:00+00:00:39.02|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-22T08:00:00+00:00:39.83",
-      "level_type": "A",
-      "level": 39.83,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T08:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-22T08:00:00+00:00:39.83|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-22T12:00:00+00:00:39.82",
-      "level_type": "V",
-      "level": 39.82,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T12:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-22T12:00:00+00:00:39.82|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-24T12:00:00+00:00:40.07",
-      "level_type": "V",
-      "level": 40.07,
-      "direction": "SELL",
-      "formed_at": "2026-11-24T12:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-24T12:00:00+00:00:40.07|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-25T08:00:00+00:00:40.1",
-      "level_type": "V",
-      "level": 40.1,
-      "direction": "SELL",
-      "formed_at": "2026-11-25T08:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-25T08:00:00+00:00:40.1|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-12-03T08:00:00+00:00:39.38",
-      "level_type": "V",
-      "level": 39.38,
-      "direction": "SELL",
-      "formed_at": "2026-12-03T08:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-03T08:00:00+00:00:39.38|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-03T12:00:00+00:00:40.62",
-      "level_type": "A",
-      "level": 40.62,
-      "direction": "SELL",
-      "formed_at": "2026-12-03T12:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-03T12:00:00+00:00:40.62|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-12-03T16:00:00+00:00:39.49",
-      "level_type": "V",
-      "level": 39.49,
-      "direction": "SELL",
-      "formed_at": "2026-12-03T16:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-03T16:00:00+00:00:39.49|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-12-03T20:00:00+00:00:40.09",
-      "level_type": "A",
-      "level": 40.09,
-      "direction": "SELL",
-      "formed_at": "2026-12-03T20:00:00+00:00",
-      "datetime": "2026-12-11T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-12-03T20:00:00+00:00:40.09|2026-12-11T16:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-21T00:00:00+00:00:38.72",
-      "level_type": "V",
-      "level": 38.72,
-      "direction": "SELL",
-      "previous_role": "BUY",
-      "new_role": "SELL",
-      "formed_at": "2026-11-21T00:00:00+00:00",
-      "datetime": "2026-12-11T20:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-21T00:00:00+00:00:38.72|2026-12-11T20:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-22T04:00:00+00:00:39.02",
-      "level_type": "V",
-      "level": 39.02,
-      "direction": "SELL",
-      "previous_role": "BUY",
-      "new_role": "SELL",
-      "formed_at": "2026-11-22T04:00:00+00:00",
-      "datetime": "2026-12-11T20:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-22T04:00:00+00:00:39.02|2026-12-11T20:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-21T00:00:00+00:00:38.72",
-      "level_type": "V",
-      "level": 38.72,
-      "direction": "SELL",
-      "formed_at": "2026-11-21T00:00:00+00:00",
-      "datetime": "2026-12-12T04:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-21T00:00:00+00:00:38.72|2026-12-12T04:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-21T00:00:00+00:00:38.72",
-      "level_type": "V",
-      "level": 38.72,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-11-21T00:00:00+00:00",
-      "datetime": "2026-12-12T08:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-21T00:00:00+00:00:38.72|2026-12-12T08:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-21T00:00:00+00:00:38.72",
-      "level_type": "V",
-      "level": 38.72,
-      "direction": "BUY",
-      "formed_at": "2026-11-21T00:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-21T00:00:00+00:00:38.72|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-11-22T04:00:00+00:00:39.02",
-      "level_type": "V",
-      "level": 39.02,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-11-22T04:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-22T04:00:00+00:00:39.02|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-22T08:00:00+00:00:39.83",
-      "level_type": "A",
-      "level": 39.83,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T08:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-22T08:00:00+00:00:39.83|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-22T12:00:00+00:00:39.82",
-      "level_type": "V",
-      "level": 39.82,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T12:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-22T12:00:00+00:00:39.82|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-12-03T16:00:00+00:00:39.49",
-      "level_type": "V",
-      "level": 39.49,
-      "direction": "SELL",
-      "formed_at": "2026-12-03T16:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-03T16:00:00+00:00:39.49|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "A:2026-12-11T16:00:00+00:00:39.28",
-      "level_type": "A",
-      "level": 39.28,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-11T16:00:00+00:00",
-      "datetime": "2026-12-12T12:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-11T16:00:00+00:00:39.28|2026-12-12T12:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-20T12:00:00+00:00:39.89",
-      "level_type": "V",
-      "level": 39.89,
-      "direction": "SELL",
-      "formed_at": "2026-11-20T12:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-20T12:00:00+00:00:39.89|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-21T16:00:00+00:00:40.11",
-      "level_type": "A",
-      "level": 40.11,
-      "direction": "SELL",
-      "formed_at": "2026-11-21T16:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-21T16:00:00+00:00:40.11|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "A:2026-11-22T08:00:00+00:00:39.83",
-      "level_type": "A",
-      "level": 39.83,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T08:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|A:2026-11-22T08:00:00+00:00:39.83|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-22T12:00:00+00:00:39.82",
-      "level_type": "V",
-      "level": 39.82,
-      "direction": "SELL",
-      "formed_at": "2026-11-22T12:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-22T12:00:00+00:00:39.82|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-24T12:00:00+00:00:40.07",
-      "level_type": "V",
-      "level": 40.07,
-      "direction": "SELL",
-      "formed_at": "2026-11-24T12:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-24T12:00:00+00:00:40.07|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "REJECTION",
-      "level_id": "V:2026-11-25T08:00:00+00:00:40.1",
-      "level_type": "V",
-      "level": 40.1,
-      "direction": "SELL",
-      "formed_at": "2026-11-25T08:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-25T08:00:00+00:00:40.1|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-12-03T08:00:00+00:00:39.38",
-      "level_type": "V",
-      "level": 39.38,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-03T08:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-03T08:00:00+00:00:39.38|2026-12-12T16:00:00+00:00"
-    },
-    {
-      "event_type": "BREAKOUT",
-      "level_id": "V:2026-12-03T16:00:00+00:00:39.49",
-      "level_type": "V",
-      "level": 39.49,
-      "direction": "BUY",
-      "previous_role": "SELL",
-      "new_role": "BUY",
-      "formed_at": "2026-12-03T16:00:00+00:00",
-      "datetime": "2026-12-12T16:00:00+00:00",
-      "market": "LTC/USDT",
-      "timeframe": "H4",
-      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-03T16:00:00+00:00:39.49|2026-12-12T16:00:00+00:00"
-    },
     {
       "event_type": "REJECTION",
       "level_id": "A:2026-12-03T20:00:00+00:00:40.09",
@@ -62316,9 +61726,638 @@
       "market": "LTC/USDT",
       "timeframe": "H4",
       "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-14T08:00:00+00:00:39.18|2026-12-15T12:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-05T04:00:00+00:00:44825.9",
+      "level_type": "A",
+      "level": 44825.9,
+      "direction": "BUY",
+      "formed_at": "2026-12-05T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "BTC/USDT",
+      "timeframe": "H4",
+      "event_key": "BTC/USDT|H4|REJECTION|A:2026-12-05T04:00:00+00:00:44825.9|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-15T08:00:00+00:00:45330.7",
+      "level_type": "A",
+      "level": 45330.7,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-15T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "BTC/USDT",
+      "timeframe": "H4",
+      "event_key": "BTC/USDT|H4|BREAKOUT|A:2026-12-15T08:00:00+00:00:45330.7|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-05T00:00:00+00:00:1389.14",
+      "level_type": "V",
+      "level": 1389.14,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-05T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ETH/USDT",
+      "timeframe": "H4",
+      "event_key": "ETH/USDT|H4|BREAKOUT|V:2026-12-05T00:00:00+00:00:1389.14|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-05T04:00:00+00:00:1409.09",
+      "level_type": "A",
+      "level": 1409.09,
+      "direction": "SELL",
+      "formed_at": "2026-12-05T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ETH/USDT",
+      "timeframe": "H4",
+      "event_key": "ETH/USDT|H4|REJECTION|A:2026-12-05T04:00:00+00:00:1409.09|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-08T12:00:00+00:00:1411.47",
+      "level_type": "V",
+      "level": 1411.47,
+      "direction": "SELL",
+      "formed_at": "2026-12-08T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ETH/USDT",
+      "timeframe": "H4",
+      "event_key": "ETH/USDT|H4|REJECTION|V:2026-12-08T12:00:00+00:00:1411.47|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-09T00:00:00+00:00:1421.56",
+      "level_type": "V",
+      "level": 1421.56,
+      "direction": "SELL",
+      "formed_at": "2026-12-09T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ETH/USDT",
+      "timeframe": "H4",
+      "event_key": "ETH/USDT|H4|REJECTION|V:2026-12-09T00:00:00+00:00:1421.56|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-15T08:00:00+00:00:1386.31",
+      "level_type": "A",
+      "level": 1386.31,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-15T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ETH/USDT",
+      "timeframe": "H4",
+      "event_key": "ETH/USDT|H4|BREAKOUT|A:2026-12-15T08:00:00+00:00:1386.31|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-08T12:00:00+00:00:437.65",
+      "level_type": "V",
+      "level": 437.65,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-08T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "BNB/USDT",
+      "timeframe": "H4",
+      "event_key": "BNB/USDT|H4|BREAKOUT|V:2026-12-08T12:00:00+00:00:437.65|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T04:00:00+00:00:437.16",
+      "level_type": "V",
+      "level": 437.16,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "BNB/USDT",
+      "timeframe": "H4",
+      "event_key": "BNB/USDT|H4|BREAKOUT|V:2026-12-11T04:00:00+00:00:437.16|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-05T00:00:00+00:00:56.23",
+      "level_type": "V",
+      "level": 56.23,
+      "direction": "SELL",
+      "formed_at": "2026-12-05T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "SOL/USDT",
+      "timeframe": "H4",
+      "event_key": "SOL/USDT|H4|REJECTION|V:2026-12-05T00:00:00+00:00:56.23|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-11T16:00:00+00:00:56.15",
+      "level_type": "V",
+      "level": 56.15,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T16:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "SOL/USDT",
+      "timeframe": "H4",
+      "event_key": "SOL/USDT|H4|REJECTION|V:2026-12-11T16:00:00+00:00:56.15|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-15T08:00:00+00:00:55.66",
+      "level_type": "A",
+      "level": 55.66,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-15T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "SOL/USDT",
+      "timeframe": "H4",
+      "event_key": "SOL/USDT|H4|BREAKOUT|A:2026-12-15T08:00:00+00:00:55.66|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-05T04:00:00+00:00:0.7472",
+      "level_type": "A",
+      "level": 0.7472,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-05T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "XRP/USDT",
+      "timeframe": "H4",
+      "event_key": "XRP/USDT|H4|BREAKOUT|A:2026-12-05T04:00:00+00:00:0.7472|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-06T04:00:00+00:00:0.7483",
+      "level_type": "A",
+      "level": 0.7483,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-06T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "XRP/USDT",
+      "timeframe": "H4",
+      "event_key": "XRP/USDT|H4|BREAKOUT|A:2026-12-06T04:00:00+00:00:0.7483|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-06T08:00:00+00:00:0.7467",
+      "level_type": "V",
+      "level": 0.7467,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-06T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "XRP/USDT",
+      "timeframe": "H4",
+      "event_key": "XRP/USDT|H4|BREAKOUT|V:2026-12-06T08:00:00+00:00:0.7467|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-15T08:00:00+00:00:0.7487",
+      "level_type": "A",
+      "level": 0.7487,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-15T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "XRP/USDT",
+      "timeframe": "H4",
+      "event_key": "XRP/USDT|H4|BREAKOUT|A:2026-12-15T08:00:00+00:00:0.7487|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-05T04:00:00+00:00:0.1223",
+      "level_type": "A",
+      "level": 0.1223,
+      "direction": "SELL",
+      "formed_at": "2026-12-05T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "ADA/USDT",
+      "timeframe": "H4",
+      "event_key": "ADA/USDT|H4|REJECTION|A:2026-12-05T04:00:00+00:00:0.1223|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-05T00:00:00+00:00:0.0453",
+      "level_type": "V",
+      "level": 0.0453,
+      "direction": "SELL",
+      "formed_at": "2026-12-05T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "DOGE/USDT",
+      "timeframe": "H4",
+      "event_key": "DOGE/USDT|H4|REJECTION|V:2026-12-05T00:00:00+00:00:0.0453|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-15T04:00:00+00:00:0.04439",
+      "level_type": "V",
+      "level": 0.04439,
+      "direction": "BUY",
+      "formed_at": "2026-12-15T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "DOGE/USDT",
+      "timeframe": "H4",
+      "event_key": "DOGE/USDT|H4|REJECTION|V:2026-12-15T04:00:00+00:00:0.04439|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-15T08:00:00+00:00:0.04496",
+      "level_type": "A",
+      "level": 0.04496,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-15T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "DOGE/USDT",
+      "timeframe": "H4",
+      "event_key": "DOGE/USDT|H4|BREAKOUT|A:2026-12-15T08:00:00+00:00:0.04496|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-04T04:00:00+00:00:0.27826",
+      "level_type": "V",
+      "level": 0.27826,
+      "direction": "BUY",
+      "formed_at": "2026-12-04T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "TRX/USDT",
+      "timeframe": "H4",
+      "event_key": "TRX/USDT|H4|REJECTION|V:2026-12-04T04:00:00+00:00:0.27826|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-14T12:00:00+00:00:0.27894",
+      "level_type": "A",
+      "level": 0.27894,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "TRX/USDT",
+      "timeframe": "H4",
+      "event_key": "TRX/USDT|H4|BREAKOUT|A:2026-12-14T12:00:00+00:00:0.27894|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T20:00:00+00:00:0.27827",
+      "level_type": "V",
+      "level": 0.27827,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T20:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "TRX/USDT",
+      "timeframe": "H4",
+      "event_key": "TRX/USDT|H4|REJECTION|V:2026-12-14T20:00:00+00:00:0.27827|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-15T00:00:00+00:00:0.27869",
+      "level_type": "A",
+      "level": 0.27869,
+      "direction": "BUY",
+      "formed_at": "2026-12-15T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "TRX/USDT",
+      "timeframe": "H4",
+      "event_key": "TRX/USDT|H4|REJECTION|A:2026-12-15T00:00:00+00:00:0.27869|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-05T12:00:00+00:00:6.959",
+      "level_type": "V",
+      "level": 6.959,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-05T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|BREAKOUT|V:2026-12-05T12:00:00+00:00:6.959|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-09T00:00:00+00:00:7.171",
+      "level_type": "V",
+      "level": 7.171,
+      "direction": "SELL",
+      "formed_at": "2026-12-09T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|REJECTION|V:2026-12-09T00:00:00+00:00:7.171|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T04:00:00+00:00:6.988",
+      "level_type": "V",
+      "level": 6.988,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|BREAKOUT|V:2026-12-11T04:00:00+00:00:6.988|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-11T08:00:00+00:00:7.102",
+      "level_type": "A",
+      "level": 7.102,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|BREAKOUT|A:2026-12-11T08:00:00+00:00:7.102|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T12:00:00+00:00:7.05",
+      "level_type": "V",
+      "level": 7.05,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|BREAKOUT|V:2026-12-11T12:00:00+00:00:7.05|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T20:00:00+00:00:7.122",
+      "level_type": "V",
+      "level": 7.122,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T20:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|BREAKOUT|V:2026-12-12T20:00:00+00:00:7.122|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T08:00:00+00:00:7.162",
+      "level_type": "V",
+      "level": 7.162,
+      "direction": "SELL",
+      "formed_at": "2026-12-14T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LINK/USDT",
+      "timeframe": "H4",
+      "event_key": "LINK/USDT|H4|REJECTION|V:2026-12-14T08:00:00+00:00:7.162|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-20T12:00:00+00:00:39.89",
+      "level_type": "V",
+      "level": 39.89,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-20T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-20T12:00:00+00:00:39.89|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-11-21T16:00:00+00:00:40.11",
+      "level_type": "A",
+      "level": 40.11,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-21T16:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-11-21T16:00:00+00:00:40.11|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-11-22T04:00:00+00:00:39.02",
+      "level_type": "V",
+      "level": 39.02,
+      "direction": "BUY",
+      "formed_at": "2026-11-22T04:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|REJECTION|V:2026-11-22T04:00:00+00:00:39.02|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-11-22T08:00:00+00:00:39.83",
+      "level_type": "A",
+      "level": 39.83,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-22T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-11-22T08:00:00+00:00:39.83|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-22T12:00:00+00:00:39.82",
+      "level_type": "V",
+      "level": 39.82,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-22T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-22T12:00:00+00:00:39.82|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-24T12:00:00+00:00:40.07",
+      "level_type": "V",
+      "level": 40.07,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-24T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-24T12:00:00+00:00:40.07|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-25T08:00:00+00:00:40.1",
+      "level_type": "V",
+      "level": 40.1,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-25T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-11-25T08:00:00+00:00:40.1|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-03T08:00:00+00:00:39.38",
+      "level_type": "V",
+      "level": 39.38,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-03T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-03T08:00:00+00:00:39.38|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-03T16:00:00+00:00:39.49",
+      "level_type": "V",
+      "level": 39.49,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-03T16:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-03T16:00:00+00:00:39.49|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-03T20:00:00+00:00:40.09",
+      "level_type": "A",
+      "level": 40.09,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-03T20:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-03T20:00:00+00:00:40.09|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-11T16:00:00+00:00:39.28",
+      "level_type": "A",
+      "level": 39.28,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T16:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-11T16:00:00+00:00:39.28|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-13T08:00:00+00:00:40.14",
+      "level_type": "A",
+      "level": 40.14,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-13T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-13T08:00:00+00:00:40.14|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-13T12:00:00+00:00:39.71",
+      "level_type": "V",
+      "level": 39.71,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-13T12:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-13T12:00:00+00:00:39.71|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-13T20:00:00+00:00:40",
+      "level_type": "V",
+      "level": 40.0,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-13T20:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|V:2026-12-13T20:00:00+00:00:40|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-14T00:00:00+00:00:40.01",
+      "level_type": "A",
+      "level": 40.01,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-14T00:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|BREAKOUT|A:2026-12-14T00:00:00+00:00:40.01|2026-12-15T16:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T08:00:00+00:00:39.18",
+      "level_type": "V",
+      "level": 39.18,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T08:00:00+00:00",
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "market": "LTC/USDT",
+      "timeframe": "H4",
+      "event_key": "LTC/USDT|H4|REJECTION|V:2026-12-14T08:00:00+00:00:39.18|2026-12-15T16:00:00+00:00"
     }
   ],
   "scan_errors": [
+    "EUR/USD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FUSD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
+    "EUR/USD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FUSD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
+    "EUR/USD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FUSD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
     "EUR/USD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FUSD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
     "EUR/GBP M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FGBP&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
     "EUR/GBP W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FGBP&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
@@ -71955,7 +71994,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 3
           },
           {
@@ -72273,8 +72312,18 @@
             "type": "A",
             "level": 45330.7,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:45038.7",
+            "type": "V",
+            "level": 45038.7,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -74697,7 +74746,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 3
           },
           {
@@ -75015,20 +75064,30 @@
             "type": "A",
             "level": 45330.7,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:45038.7",
+            "type": "V",
+            "level": 45038.7,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 45330.7,
-          "high": 46160.9,
-          "low": 44617.8,
-          "close": 45038.7
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 45038.7,
+          "high": 45847.5,
+          "low": 44755.4,
+          "close": 45459.1
         }
       }
     },
@@ -84395,10 +84454,10 @@
             "type": "V",
             "level": 1389.14,
             "formed_at": "2026-12-05T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-05T04:00:00+00:00:1409.09",
@@ -84407,7 +84466,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -84477,7 +84536,7 @@
             "formed_at": "2026-12-08T12:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -84497,7 +84556,7 @@
             "formed_at": "2026-12-09T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-11T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -84705,8 +84764,18 @@
             "type": "A",
             "level": 1386.31,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:1384.63",
+            "type": "V",
+            "level": 1384.63,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -87007,10 +87076,10 @@
             "type": "V",
             "level": 1389.14,
             "formed_at": "2026-12-05T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-05T04:00:00+00:00:1409.09",
@@ -87019,7 +87088,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -87089,7 +87158,7 @@
             "formed_at": "2026-12-08T12:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -87109,7 +87178,7 @@
             "formed_at": "2026-12-09T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-11T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -87317,20 +87386,30 @@
             "type": "A",
             "level": 1386.31,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:1384.63",
+            "type": "V",
+            "level": 1384.63,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 1386.31,
-          "high": 1411.78,
-          "low": 1370.71,
-          "close": 1384.63
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 1384.63,
+          "high": 1422.45,
+          "low": 1378.24,
+          "close": 1407.59
         }
       }
     },
@@ -96707,10 +96786,10 @@
             "type": "V",
             "level": 437.65,
             "formed_at": "2026-12-08T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-08T16:00:00+00:00:447.19",
@@ -96787,10 +96866,10 @@
             "type": "V",
             "level": 437.16,
             "formed_at": "2026-12-11T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-11T08:00:00+00:00:443.24",
@@ -99339,10 +99418,10 @@
             "type": "V",
             "level": 437.65,
             "formed_at": "2026-12-08T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-08T16:00:00+00:00:447.19",
@@ -99419,10 +99498,10 @@
             "type": "V",
             "level": 437.16,
             "formed_at": "2026-12-11T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-11T08:00:00+00:00:443.24",
@@ -99546,13 +99625,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 429.77,
-          "high": 438.23,
-          "low": 427.78,
-          "close": 432.03
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 432.03,
+          "high": 440.49,
+          "low": 430.02,
+          "close": 438.29
         }
       }
     },
@@ -108771,7 +108850,7 @@
             "formed_at": "2026-12-05T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 5
           },
           {
@@ -108951,7 +109030,7 @@
             "formed_at": "2026-12-11T16:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -109059,8 +109138,18 @@
             "type": "A",
             "level": 55.66,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:55.3",
+            "type": "V",
+            "level": 55.3,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -111233,7 +111322,7 @@
             "formed_at": "2026-12-05T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 5
           },
           {
@@ -111413,7 +111502,7 @@
             "formed_at": "2026-12-11T16:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -111521,20 +111610,30 @@
             "type": "A",
             "level": 55.66,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:55.3",
+            "type": "V",
+            "level": 55.3,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 55.66,
-          "high": 56.66,
-          "low": 54.75,
-          "close": 55.3
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 55.3,
+          "high": 56.51,
+          "low": 55.11,
+          "close": 56.12
         }
       }
     },
@@ -120641,10 +120740,10 @@
             "type": "A",
             "level": 0.7472,
             "formed_at": "2026-12-05T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 6
+            "breakout_count": 7
           },
           {
             "id": "V:2026-12-05T12:00:00+00:00:0.7095",
@@ -120661,20 +120760,20 @@
             "type": "A",
             "level": 0.7483,
             "formed_at": "2026-12-06T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-06T08:00:00+00:00:0.7467",
             "type": "V",
             "level": 0.7467,
             "formed_at": "2026-12-06T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-06T12:00:00+00:00:0.7777",
@@ -120941,8 +121040,18 @@
             "type": "A",
             "level": 0.7487,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:0.7429",
+            "type": "V",
+            "level": 0.7429,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -123243,10 +123352,10 @@
             "type": "A",
             "level": 0.7472,
             "formed_at": "2026-12-05T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 6
+            "breakout_count": 7
           },
           {
             "id": "V:2026-12-05T12:00:00+00:00:0.7095",
@@ -123263,20 +123372,20 @@
             "type": "A",
             "level": 0.7483,
             "formed_at": "2026-12-06T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-06T08:00:00+00:00:0.7467",
             "type": "V",
             "level": 0.7467,
             "formed_at": "2026-12-06T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-06T12:00:00+00:00:0.7777",
@@ -123543,20 +123652,30 @@
             "type": "A",
             "level": 0.7487,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:0.7429",
+            "type": "V",
+            "level": 0.7429,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 0.7487,
-          "high": 0.7614,
-          "low": 0.7405,
-          "close": 0.7429
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 0.7429,
+          "high": 0.7604,
+          "low": 0.7407,
+          "close": 0.7524
         }
       }
     },
@@ -132905,7 +133024,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -135477,7 +135596,7 @@
             "formed_at": "2026-12-05T04:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -135792,13 +135911,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 0.1196,
-          "high": 0.1234,
-          "low": 0.1191,
-          "close": 0.1202
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 0.1202,
+          "high": 0.1228,
+          "low": 0.1199,
+          "close": 0.1214
         }
       }
     },
@@ -144997,7 +145116,7 @@
             "formed_at": "2026-12-05T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 3
           },
           {
@@ -145357,7 +145476,7 @@
             "formed_at": "2026-12-15T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -145365,8 +145484,18 @@
             "type": "A",
             "level": 0.04496,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:0.04461",
+            "type": "V",
+            "level": 0.04461,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -147759,7 +147888,7 @@
             "formed_at": "2026-12-05T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 3
           },
           {
@@ -148119,7 +148248,7 @@
             "formed_at": "2026-12-15T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -148127,20 +148256,30 @@
             "type": "A",
             "level": 0.04496,
             "formed_at": "2026-12-15T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-15T12:00:00+00:00:0.04461",
+            "type": "V",
+            "level": 0.04461,
+            "formed_at": "2026-12-15T12:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 0.04496,
-          "high": 0.04596,
-          "low": 0.04434,
-          "close": 0.04461
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 0.04461,
+          "high": 0.04558,
+          "low": 0.04438,
+          "close": 0.04502
         }
       }
     },
@@ -157199,7 +157338,7 @@
             "formed_at": "2026-12-04T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 4
           },
           {
@@ -157447,10 +157586,10 @@
             "type": "A",
             "level": 0.27894,
             "formed_at": "2026-12-14T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "id": "V:2026-12-14T20:00:00+00:00:0.27827",
@@ -157459,7 +157598,7 @@
             "formed_at": "2026-12-14T20:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -157469,7 +157608,7 @@
             "formed_at": "2026-12-15T00:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -159651,7 +159790,7 @@
             "formed_at": "2026-12-04T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 4
           },
           {
@@ -159899,10 +160038,10 @@
             "type": "A",
             "level": 0.27894,
             "formed_at": "2026-12-14T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "id": "V:2026-12-14T20:00:00+00:00:0.27827",
@@ -159911,7 +160050,7 @@
             "formed_at": "2026-12-14T20:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T12:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -159921,7 +160060,7 @@
             "formed_at": "2026-12-15T00:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -159936,13 +160075,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 0.27839,
-          "high": 0.27908,
-          "low": 0.27736,
-          "close": 0.27892
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 0.27892,
+          "high": 0.28063,
+          "low": 0.27823,
+          "close": 0.28002
         }
       }
     },
@@ -169439,10 +169578,10 @@
             "type": "V",
             "level": 6.959,
             "formed_at": "2026-12-05T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-06T00:00:00+00:00:7.434",
@@ -169561,7 +169700,7 @@
             "formed_at": "2026-12-09T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 7
           },
           {
@@ -169639,30 +169778,30 @@
             "type": "V",
             "level": 6.988,
             "formed_at": "2026-12-11T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-11T08:00:00+00:00:7.102",
             "type": "A",
             "level": 7.102,
             "formed_at": "2026-12-11T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T16:00:00+00:00",
-            "breakout_count": 2
+            "breakout_count": 3
           },
           {
             "id": "V:2026-12-11T12:00:00+00:00:7.05",
             "type": "V",
             "level": 7.05,
             "formed_at": "2026-12-11T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-12T04:00:00+00:00:7.257",
@@ -169699,10 +169838,10 @@
             "type": "V",
             "level": 7.122,
             "formed_at": "2026-12-12T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T20:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-13T04:00:00+00:00:7.273",
@@ -169761,7 +169900,7 @@
             "formed_at": "2026-12-14T08:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -172031,10 +172170,10 @@
             "type": "V",
             "level": 6.959,
             "formed_at": "2026-12-05T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-06T00:00:00+00:00:7.434",
@@ -172153,7 +172292,7 @@
             "formed_at": "2026-12-09T00:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 7
           },
           {
@@ -172231,30 +172370,30 @@
             "type": "V",
             "level": 6.988,
             "formed_at": "2026-12-11T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-11T08:00:00+00:00:7.102",
             "type": "A",
             "level": 7.102,
             "formed_at": "2026-12-11T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T16:00:00+00:00",
-            "breakout_count": 2
+            "breakout_count": 3
           },
           {
             "id": "V:2026-12-11T12:00:00+00:00:7.05",
             "type": "V",
             "level": 7.05,
             "formed_at": "2026-12-11T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-12T04:00:00+00:00:7.257",
@@ -172291,10 +172430,10 @@
             "type": "V",
             "level": 7.122,
             "formed_at": "2026-12-12T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T20:00:00+00:00",
-            "breakout_count": 1
+            "breakout_count": 2
           },
           {
             "id": "A:2026-12-13T04:00:00+00:00:7.273",
@@ -172353,7 +172492,7 @@
             "formed_at": "2026-12-14T08:00:00+00:00",
             "role": "SELL",
             "last_close_side": "BELOW",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 1
           },
           {
@@ -172377,14 +172516,14 @@
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 6.905,
-          "high": 7.05,
-          "low": 6.864,
-          "close": 6.949
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 6.949,
+          "high": 7.185,
+          "low": 6.907,
+          "close": 7.131
         }
       }
     },
@@ -181031,10 +181170,10 @@
             "type": "V",
             "level": 39.89,
             "formed_at": "2026-11-20T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 15
+            "breakout_count": 16
           },
           {
             "id": "A:2026-11-20T20:00:00+00:00:40.6",
@@ -181061,10 +181200,10 @@
             "type": "A",
             "level": 40.11,
             "formed_at": "2026-11-21T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 14
+            "breakout_count": 15
           },
           {
             "id": "V:2026-11-22T04:00:00+00:00:39.02",
@@ -181073,7 +181212,7 @@
             "formed_at": "2026-11-22T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T08:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 6
           },
           {
@@ -181081,20 +181220,20 @@
             "type": "A",
             "level": 39.83,
             "formed_at": "2026-11-22T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 12
+            "breakout_count": 13
           },
           {
             "id": "V:2026-11-22T12:00:00+00:00:39.82",
             "type": "V",
             "level": 39.82,
             "formed_at": "2026-11-22T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 11
+            "breakout_count": 12
           },
           {
             "id": "A:2026-11-23T12:00:00+00:00:42.56",
@@ -181131,10 +181270,10 @@
             "type": "V",
             "level": 40.07,
             "formed_at": "2026-11-24T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 11
+            "breakout_count": 12
           },
           {
             "id": "A:2026-11-24T20:00:00+00:00:40.85",
@@ -181151,10 +181290,10 @@
             "type": "V",
             "level": 40.1,
             "formed_at": "2026-11-25T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 9
+            "breakout_count": 10
           },
           {
             "id": "A:2026-11-26T00:00:00+00:00:43.75",
@@ -181351,10 +181490,10 @@
             "type": "V",
             "level": 39.38,
             "formed_at": "2026-12-03T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 5
+            "breakout_count": 6
           },
           {
             "id": "A:2026-12-03T12:00:00+00:00:40.62",
@@ -181371,20 +181510,20 @@
             "type": "V",
             "level": 39.49,
             "formed_at": "2026-12-03T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 5
+            "breakout_count": 6
           },
           {
             "id": "A:2026-12-03T20:00:00+00:00:40.09",
             "type": "A",
             "level": 40.09,
             "formed_at": "2026-12-03T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 6
+            "breakout_count": 7
           },
           {
             "id": "V:2026-12-04T20:00:00+00:00:33.63",
@@ -181601,10 +181740,10 @@
             "type": "A",
             "level": 39.28,
             "formed_at": "2026-12-11T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-12T00:00:00+00:00:37.84",
@@ -181621,20 +181760,20 @@
             "type": "A",
             "level": 40.14,
             "formed_at": "2026-12-13T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T04:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-13T12:00:00+00:00:39.71",
             "type": "V",
             "level": 39.71,
             "formed_at": "2026-12-13T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-13T16:00:00+00:00:40.44",
@@ -181651,20 +181790,20 @@
             "type": "V",
             "level": 40.0,
             "formed_at": "2026-12-13T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-14T00:00:00+00:00:40.01",
             "type": "A",
             "level": 40.01,
             "formed_at": "2026-12-14T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 2
+            "breakout_count": 3
           },
           {
             "id": "V:2026-12-14T08:00:00+00:00:39.18",
@@ -181673,7 +181812,7 @@
             "formed_at": "2026-12-14T08:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -183473,10 +183612,10 @@
             "type": "V",
             "level": 39.89,
             "formed_at": "2026-11-20T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 15
+            "breakout_count": 16
           },
           {
             "id": "A:2026-11-20T20:00:00+00:00:40.6",
@@ -183503,10 +183642,10 @@
             "type": "A",
             "level": 40.11,
             "formed_at": "2026-11-21T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 14
+            "breakout_count": 15
           },
           {
             "id": "V:2026-11-22T04:00:00+00:00:39.02",
@@ -183515,7 +183654,7 @@
             "formed_at": "2026-11-22T04:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": "2026-12-15T08:00:00+00:00",
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 6
           },
           {
@@ -183523,20 +183662,20 @@
             "type": "A",
             "level": 39.83,
             "formed_at": "2026-11-22T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 12
+            "breakout_count": 13
           },
           {
             "id": "V:2026-11-22T12:00:00+00:00:39.82",
             "type": "V",
             "level": 39.82,
             "formed_at": "2026-11-22T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 11
+            "breakout_count": 12
           },
           {
             "id": "A:2026-11-23T12:00:00+00:00:42.56",
@@ -183573,10 +183712,10 @@
             "type": "V",
             "level": 40.07,
             "formed_at": "2026-11-24T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 11
+            "breakout_count": 12
           },
           {
             "id": "A:2026-11-24T20:00:00+00:00:40.85",
@@ -183593,10 +183732,10 @@
             "type": "V",
             "level": 40.1,
             "formed_at": "2026-11-25T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 9
+            "breakout_count": 10
           },
           {
             "id": "A:2026-11-26T00:00:00+00:00:43.75",
@@ -183793,10 +183932,10 @@
             "type": "V",
             "level": 39.38,
             "formed_at": "2026-12-03T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 5
+            "breakout_count": 6
           },
           {
             "id": "A:2026-12-03T12:00:00+00:00:40.62",
@@ -183813,20 +183952,20 @@
             "type": "V",
             "level": 39.49,
             "formed_at": "2026-12-03T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 5
+            "breakout_count": 6
           },
           {
             "id": "A:2026-12-03T20:00:00+00:00:40.09",
             "type": "A",
             "level": 40.09,
             "formed_at": "2026-12-03T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T12:00:00+00:00",
-            "breakout_count": 6
+            "breakout_count": 7
           },
           {
             "id": "V:2026-12-04T20:00:00+00:00:33.63",
@@ -184043,10 +184182,10 @@
             "type": "A",
             "level": 39.28,
             "formed_at": "2026-12-11T16:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-12T00:00:00+00:00:37.84",
@@ -184063,20 +184202,20 @@
             "type": "A",
             "level": 40.14,
             "formed_at": "2026-12-13T08:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-14T04:00:00+00:00",
-            "breakout_count": 4
+            "breakout_count": 5
           },
           {
             "id": "V:2026-12-13T12:00:00+00:00:39.71",
             "type": "V",
             "level": 39.71,
             "formed_at": "2026-12-13T12:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T12:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-13T16:00:00+00:00:40.44",
@@ -184093,20 +184232,20 @@
             "type": "V",
             "level": 40.0,
             "formed_at": "2026-12-13T20:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 3
+            "breakout_count": 4
           },
           {
             "id": "A:2026-12-14T00:00:00+00:00:40.01",
             "type": "A",
             "level": 40.01,
             "formed_at": "2026-12-14T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": "2026-12-15T00:00:00+00:00",
-            "breakout_count": 2
+            "breakout_count": 3
           },
           {
             "id": "V:2026-12-14T08:00:00+00:00:39.18",
@@ -184115,7 +184254,7 @@
             "formed_at": "2026-12-14T08:00:00+00:00",
             "role": "BUY",
             "last_close_side": "ABOVE",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-15T16:00:00+00:00",
             "breakout_count": 2
           },
           {
@@ -184140,13 +184279,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-15T12:00:00+00:00",
+        "last_processed": "2026-12-15T16:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-15T12:00:00+00:00",
-          "open": 38.52,
-          "high": 39.8,
-          "low": 38.48,
-          "close": 39.27
+          "datetime": "2026-12-15T16:00:00+00:00",
+          "open": 39.27,
+          "high": 40.21,
+          "low": 38.99,
+          "close": 40.17
         }
       }
     }
