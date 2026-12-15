@@ -1007,11 +1007,11 @@
             "type": "V",
             "level": 1.07638,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:1.07638",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -1020,18 +1020,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.07898",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.07896,
-          "high": 1.07931,
-          "low": 1.07739,
-          "close": 1.0781
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.0781,
+          "high": 1.07935,
+          "low": 1.07377,
+          "close": 1.07427
         },
         "levels": [
           {
@@ -1288,11 +1288,11 @@
             "type": "V",
             "level": 1.07638,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:1.07638",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -1301,7 +1301,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.07898",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -1645,18 +1645,18 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:1.07424",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.07418,
-          "high": 1.07501,
-          "low": 1.07377,
-          "close": 1.07427
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.07423,
+          "high": 1.07457,
+          "low": 1.07404,
+          "close": 1.07435
         },
         "levels": [
           {
@@ -1996,7 +1996,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:1.07424",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -3132,7 +3132,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-07T00:00:00+00:00:0.83653",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -3149,21 +3149,31 @@
             "type": "A",
             "level": 0.83484,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-11T00:00:00+00:00:0.83484",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.83441",
+            "type": "V",
+            "level": 0.83441,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.83456,
-          "high": 0.83547,
-          "low": 0.83308,
-          "close": 0.83441
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.83443,
+          "high": 0.83653,
+          "low": 0.834,
+          "close": 0.83612
         },
         "levels": [
           {
@@ -3403,7 +3413,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-07T00:00:00+00:00:0.83653",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -3420,9 +3430,19 @@
             "type": "A",
             "level": 0.83484,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-11T00:00:00+00:00:0.83484",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.83441",
+            "type": "V",
+            "level": 0.83441,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -3762,13 +3782,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.83517,
-          "high": 0.83653,
-          "low": 0.83493,
-          "close": 0.83612
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.83608,
+          "high": 0.83644,
+          "low": 0.83576,
+          "close": 0.83623
         },
         "levels": [
           {
@@ -4904,18 +4924,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-04-12T00:00:00+00:00:1.66357",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.65898,
             "formed_at": "2026-06-29T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-06-29T00:00:00+00:00:1.65898",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -4971,21 +4991,21 @@
             "type": "A",
             "level": 1.65752,
             "formed_at": "2026-11-22T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-22T00:00:00+00:00:1.65752",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
             "level": 1.65683,
             "formed_at": "2026-11-25T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-25T00:00:00+00:00:1.65683",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -5014,7 +5034,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-09T00:00:00+00:00:1.65038",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -5024,28 +5044,38 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:1.6526",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.6555,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:1.6555",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:1.65335",
+            "type": "V",
+            "level": 1.65335,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.65546,
-          "high": 1.65631,
-          "low": 1.65065,
-          "close": 1.65335
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.65298,
+          "high": 1.66562,
+          "low": 1.6482,
+          "close": 1.66326
         },
         "levels": [
           {
@@ -5235,18 +5265,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-04-12T00:00:00+00:00:1.66357",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.65898,
             "formed_at": "2026-06-29T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-06-29T00:00:00+00:00:1.65898",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -5302,21 +5332,21 @@
             "type": "A",
             "level": 1.65752,
             "formed_at": "2026-11-22T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-22T00:00:00+00:00:1.65752",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
             "level": 1.65683,
             "formed_at": "2026-11-25T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-25T00:00:00+00:00:1.65683",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -5345,7 +5375,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-09T00:00:00+00:00:1.65038",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -5355,16 +5385,26 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:1.6526",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.6555,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:1.6555",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:1.65335",
+            "type": "V",
+            "level": 1.65335,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -5594,13 +5634,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.6615,
-          "high": 1.66562,
-          "low": 1.66085,
-          "close": 1.66326
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.66334,
+          "high": 1.66558,
+          "low": 1.66237,
+          "close": 1.66488
         },
         "levels": [
           {
@@ -6876,7 +6916,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-08T00:00:00+00:00:1.54802",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -6893,11 +6933,11 @@
             "type": "V",
             "level": 1.55036,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:1.55036",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -6906,18 +6946,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.55135",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
-        "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BEARISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.55132,
-          "high": 1.5526,
-          "low": 1.54732,
-          "close": 1.55075
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.55038,
+          "high": 1.55256,
+          "low": 1.54758,
+          "close": 1.54943
         },
         "levels": [
           {
@@ -7137,7 +7177,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-08T00:00:00+00:00:1.54802",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -7154,11 +7194,11 @@
             "type": "V",
             "level": 1.55036,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:1.55036",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -7167,7 +7207,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.55135",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -7471,7 +7511,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T08:00:00+00:00:1.54934",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -7483,16 +7523,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:1.55175",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.54943",
+            "type": "V",
+            "level": 1.54943,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.5517,
-          "high": 1.55229,
-          "low": 1.54927,
-          "close": 1.54943
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.5495,
+          "high": 1.55058,
+          "low": 1.54921,
+          "close": 1.55001
         },
         "levels": [
           {
@@ -7792,7 +7842,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T08:00:00+00:00:1.54934",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -7802,6 +7852,16 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T12:00:00+00:00:1.55175",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.54943",
+            "type": "V",
+            "level": 1.54943,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -9095,21 +9155,21 @@
             "type": "V",
             "level": 173.87787,
             "formed_at": "2026-12-03T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-03T00:00:00+00:00:173.87787",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 173.89616,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:173.89616",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -9128,18 +9188,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:174.03881",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 174.03997,
-          "high": 174.1637,
-          "low": 173.46523,
-          "close": 173.96813
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 174.00988,
+          "high": 174.34671,
+          "low": 173.70976,
+          "close": 173.84154
         },
         "levels": [
           {
@@ -9316,21 +9376,21 @@
             "type": "V",
             "level": 173.87787,
             "formed_at": "2026-12-03T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-03T00:00:00+00:00:173.87787",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 173.89616,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:173.89616",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -9349,7 +9409,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:174.03881",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -9558,13 +9618,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 173.93213,
-          "high": 174.00925,
-          "low": 173.70976,
-          "close": 173.84154
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 173.84932,
+          "high": 173.89144,
+          "low": 173.74789,
+          "close": 173.8223
         },
         "levels": [
           {
@@ -11120,7 +11180,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-09T00:00:00+00:00:0.92891",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -11130,28 +11190,38 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-10T00:00:00+00:00:0.9317",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 0.93055,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:0.93055",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.9293",
+            "type": "V",
+            "level": 0.9293,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.93053,
-          "high": 0.93123,
-          "low": 0.92618,
-          "close": 0.9293
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.92947,
+          "high": 0.93246,
+          "low": 0.92625,
+          "close": 0.93105
         },
         "levels": [
           {
@@ -11311,7 +11381,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-09T00:00:00+00:00:0.92891",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -11321,16 +11391,26 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-10T00:00:00+00:00:0.9317",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 0.93055,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:0.93055",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.9293",
+            "type": "V",
+            "level": 0.9293,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -11535,7 +11615,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T04:00:00+00:00:0.93099",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -11547,16 +11627,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:0.93213",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:0.93105",
+            "type": "V",
+            "level": 0.93105,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.93226,
-          "high": 0.93226,
-          "low": 0.93039,
-          "close": 0.93105
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.9311,
+          "high": 0.9317,
+          "low": 0.93059,
+          "close": 0.93112
         },
         "levels": [
           {
@@ -11756,7 +11846,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T04:00:00+00:00:0.93099",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -11766,6 +11856,16 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T12:00:00+00:00:0.93213",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:0.93105",
+            "type": "V",
+            "level": 0.93105,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -13887,21 +13987,21 @@
             "type": "A",
             "level": 1.44081,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:1.44081",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.43779,
-          "high": 1.43903,
-          "low": 1.435,
-          "close": 1.43812
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.43806,
+          "high": 1.44486,
+          "low": 1.43686,
+          "close": 1.44239
         },
         "levels": [
           {
@@ -14088,11 +14188,11 @@
             "type": "A",
             "level": 1.44081,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:1.44081",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           }
         ]
       },
@@ -14287,16 +14387,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:1.44465",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.44239",
+            "type": "V",
+            "level": 1.44239,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.44455,
-          "high": 1.44486,
-          "low": 1.44235,
-          "close": 1.44239
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.44242,
+          "high": 1.44315,
+          "low": 1.44202,
+          "close": 1.44278
         },
         "levels": [
           {
@@ -14486,6 +14596,16 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T12:00:00+00:00:1.44465",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.44239",
+            "type": "V",
+            "level": 1.44239,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -15699,11 +15819,11 @@
             "type": "A",
             "level": 161.67764,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:161.67764",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -15712,18 +15832,18 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-12T00:00:00+00:00:161.30313",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 161.30404,
-          "high": 161.48715,
-          "low": 160.85952,
-          "close": 161.36466
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 161.40392,
+          "high": 161.98696,
+          "low": 161.18273,
+          "close": 161.82977
         },
         "levels": [
           {
@@ -15940,11 +16060,11 @@
             "type": "A",
             "level": 161.67764,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:161.67764",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -15953,7 +16073,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-12T00:00:00+00:00:161.30313",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -16252,13 +16372,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 161.92508,
-          "high": 161.9522,
-          "low": 161.69184,
-          "close": 161.82977
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 161.83395,
+          "high": 161.8687,
+          "low": 161.71886,
+          "close": 161.78723
         },
         "levels": [
           {
@@ -17621,21 +17741,31 @@
             "type": "A",
             "level": 0.86552,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:0.86552",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.86217",
+            "type": "V",
+            "level": 0.86217,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.86244,
-          "high": 0.86367,
-          "low": 0.85898,
-          "close": 0.86217
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.86213,
+          "high": 0.86803,
+          "low": 0.85907,
+          "close": 0.86671
         },
         "levels": [
           {
@@ -17812,9 +17942,19 @@
             "type": "A",
             "level": 0.86552,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:0.86552",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.86217",
+            "type": "V",
+            "level": 0.86217,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -18034,12 +18174,12 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.86788,
-          "high": 0.86788,
-          "low": 0.86579,
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.86676,
+          "high": 0.86721,
+          "low": 0.86622,
           "close": 0.86671
         },
         "levels": [
@@ -19423,11 +19563,11 @@
             "type": "A",
             "level": 1.98451,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:1.98451",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -19436,28 +19576,38 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:1.97954",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.98368,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:1.98368",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:1.98106",
+            "type": "V",
+            "level": 1.98106,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.98364,
-          "high": 1.98552,
-          "low": 1.97823,
-          "close": 1.98106
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.98097,
+          "high": 1.99183,
+          "low": 1.9736,
+          "close": 1.98936
         },
         "levels": [
           {
@@ -19694,11 +19844,11 @@
             "type": "A",
             "level": 1.98451,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:1.98451",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -19707,16 +19857,26 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:1.97954",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 1.98368,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:1.98368",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:1.98106",
+            "type": "V",
+            "level": 1.98106,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -19958,11 +20118,11 @@
             "type": "A",
             "level": 1.99066,
             "formed_at": "2026-11-25T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-25T04:00:00+00:00:1.99066",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -20063,16 +20223,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:1.98913",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.98936",
+            "type": "V",
+            "level": 1.98936,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.98938,
-          "high": 1.99183,
-          "low": 1.98832,
-          "close": 1.98936
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.98944,
+          "high": 1.99225,
+          "low": 1.98873,
+          "close": 1.99101
         },
         "levels": [
           {
@@ -20309,11 +20479,11 @@
             "type": "A",
             "level": 1.99066,
             "formed_at": "2026-11-25T04:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-11-25T04:00:00+00:00:1.99066",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
@@ -20412,6 +20582,16 @@
             "role": "SELL",
             "last_close_side": "ABOVE",
             "id": "A:2026-12-14T12:00:00+00:00:1.98913",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.98936",
+            "type": "V",
+            "level": 1.98936,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -21485,11 +21665,11 @@
             "type": "V",
             "level": 1.85699,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:1.85699",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -21498,18 +21678,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.85889",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
-        "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BEARISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.85885,
-          "high": 1.86114,
-          "low": 1.85529,
-          "close": 1.85808
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.85801,
+          "high": 1.85919,
+          "low": 1.85301,
+          "close": 1.85333
         },
         "levels": [
           {
@@ -21666,11 +21846,11 @@
             "type": "V",
             "level": 1.85699,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:1.85699",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -21679,7 +21859,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.85889",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -21905,16 +22085,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:1.858",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.85333",
+            "type": "V",
+            "level": 1.85333,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.85792,
-          "high": 1.85861,
-          "low": 1.85301,
-          "close": 1.85333
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.85328,
+          "high": 1.85467,
+          "low": 1.85239,
+          "close": 1.85365
         },
         "levels": [
           {
@@ -22134,6 +22324,16 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T12:00:00+00:00:1.858",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:1.85333",
+            "type": "V",
+            "level": 1.85333,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -23467,21 +23667,21 @@
             "type": "V",
             "level": 208.02955,
             "formed_at": "2026-11-30T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-30T00:00:00+00:00:208.02955",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 208.3837,
             "formed_at": "2026-12-07T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-07T00:00:00+00:00:208.3837",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -23497,21 +23697,31 @@
             "type": "V",
             "level": 208.46262,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:208.46262",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:208.61691",
+            "type": "A",
+            "level": 208.61691,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BEARISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 208.54209,
-          "high": 208.80132,
-          "low": 208.22681,
-          "close": 208.61691
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 208.57662,
+          "high": 208.86212,
+          "low": 207.68112,
+          "close": 207.92881
         },
         "levels": [
           {
@@ -23708,21 +23918,21 @@
             "type": "V",
             "level": 208.02955,
             "formed_at": "2026-11-30T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-30T00:00:00+00:00:208.02955",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 208.3837,
             "formed_at": "2026-12-07T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-07T00:00:00+00:00:208.3837",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -23738,9 +23948,19 @@
             "type": "V",
             "level": 208.46262,
             "formed_at": "2026-12-11T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-11T00:00:00+00:00:208.46262",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:208.61691",
+            "type": "A",
+            "level": 208.61691,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -23862,11 +24082,11 @@
             "type": "V",
             "level": 207.89234,
             "formed_at": "2026-11-25T12:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-25T12:00:00+00:00:207.89234",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -23930,13 +24150,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 208.25711,
-          "high": 208.34713,
-          "low": 207.68112,
-          "close": 207.92881
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 207.93309,
+          "high": 207.96967,
+          "low": 207.76024,
+          "close": 207.86589
         },
         "levels": [
           {
@@ -24053,11 +24273,11 @@
             "type": "V",
             "level": 207.89234,
             "formed_at": "2026-11-25T12:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-25T12:00:00+00:00:207.89234",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -25632,18 +25852,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.11503",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.115,
-          "high": 1.11618,
-          "low": 1.10948,
-          "close": 1.11398
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.1139,
+          "high": 1.1165,
+          "low": 1.10941,
+          "close": 1.1136
         },
         "levels": [
           {
@@ -25883,7 +26103,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.11503",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -26092,13 +26312,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.11625,
-          "high": 1.11625,
-          "low": 1.11278,
-          "close": 1.1136
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.11365,
+          "high": 1.11449,
+          "low": 1.11306,
+          "close": 1.11352
         },
         "levels": [
           {
@@ -27331,21 +27551,21 @@
             "type": "V",
             "level": 0.93584,
             "formed_at": "2026-12-04T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-04T00:00:00+00:00:0.93584",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 0.93596,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:0.93596",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -27364,28 +27584,38 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.93813",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.93711,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.93711",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.9379",
+            "type": "A",
+            "level": 0.9379,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.93709,
-          "high": 0.93876,
-          "low": 0.93533,
-          "close": 0.9379
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.93793,
+          "high": 0.94004,
+          "low": 0.93052,
+          "close": 0.93162
         },
         "levels": [
           {
@@ -27682,21 +27912,21 @@
             "type": "V",
             "level": 0.93584,
             "formed_at": "2026-12-04T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-04T00:00:00+00:00:0.93584",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 0.93596,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:0.93596",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -27715,16 +27945,26 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.93813",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.93711,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.93711",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.9379",
+            "type": "A",
+            "level": 0.9379,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -28124,13 +28364,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.9339,
-          "high": 0.93421,
-          "low": 0.93052,
-          "close": 0.93162
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.93156,
+          "high": 0.93257,
+          "low": 0.93047,
+          "close": 0.93103
         },
         "levels": [
           {
@@ -29486,7 +29726,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-12-25T00:00:00+00:00:104.43752",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -29496,18 +29736,18 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-12-29T00:00:00+00:00:104.50341",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 104.7395,
             "formed_at": "2025-12-31T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2025-12-31T00:00:00+00:00:104.7395",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -29603,11 +29843,11 @@
             "type": "V",
             "level": 104.90806,
             "formed_at": "2026-11-22T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-22T00:00:00+00:00:104.90806",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -29636,28 +29876,38 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:105.31256",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 105.13011,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:105.13011",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:105.25235",
+            "type": "A",
+            "level": 105.25235,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 105.13088,
-          "high": 105.33331,
-          "low": 104.79297,
-          "close": 105.25235
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 105.27202,
+          "high": 105.69779,
+          "low": 104.30119,
+          "close": 104.52552
         },
         "levels": [
           {
@@ -29807,7 +30057,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-12-25T00:00:00+00:00:104.43752",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -29817,18 +30067,18 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-12-29T00:00:00+00:00:104.50341",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 104.7395,
             "formed_at": "2025-12-31T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2025-12-31T00:00:00+00:00:104.7395",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -29924,11 +30174,11 @@
             "type": "V",
             "level": 104.90806,
             "formed_at": "2026-11-22T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-22T00:00:00+00:00:104.90806",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -29957,16 +30207,26 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:105.31256",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 105.13011,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:105.13011",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:105.25235",
+            "type": "A",
+            "level": 105.25235,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -30246,13 +30506,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 104.68671,
-          "high": 104.73555,
-          "low": 104.30119,
-          "close": 104.52552
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 104.52025,
+          "high": 104.56375,
+          "low": 104.35266,
+          "close": 104.40081
         },
         "levels": [
           {
@@ -32185,11 +32445,11 @@
             "type": "V",
             "level": 0.56075,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:0.56075",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -32198,28 +32458,38 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-10T00:00:00+00:00:0.5632",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.56211,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.56211",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.56224",
+            "type": "A",
+            "level": 0.56224,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.5621,
-          "high": 0.5632,
-          "low": 0.56045,
-          "close": 0.56224
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.56229,
+          "high": 0.56404,
+          "low": 0.55883,
+          "close": 0.55982
         },
         "levels": [
           {
@@ -32526,11 +32796,11 @@
             "type": "V",
             "level": 0.56075,
             "formed_at": "2026-12-06T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-06T00:00:00+00:00:0.56075",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -32539,16 +32809,26 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-10T00:00:00+00:00:0.5632",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.56211,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.56211",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.56224",
+            "type": "A",
+            "level": 0.56224,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -32808,13 +33088,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.56109,
-          "high": 0.56109,
-          "low": 0.55883,
-          "close": 0.55982
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.55978,
+          "high": 0.56002,
+          "low": 0.55899,
+          "close": 0.55928
         },
         "levels": [
           {
@@ -34320,7 +34600,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:112.25709",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -34330,18 +34610,28 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-12T00:00:00+00:00:112.18803",
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:112.21746",
+            "type": "A",
+            "level": 112.21746,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 112.18853,
-          "high": 112.44494,
-          "low": 112.05761,
-          "close": 112.21746
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 112.24036,
+          "high": 112.58884,
+          "low": 112.02417,
+          "close": 112.19102
         },
         "levels": [
           {
@@ -34541,7 +34831,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:112.25709",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -34551,6 +34841,16 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-12T00:00:00+00:00:112.18803",
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:112.21746",
+            "type": "A",
+            "level": 112.21746,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -34635,7 +34935,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-01T08:00:00+00:00:112.07702",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -34695,18 +34995,28 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:112.09638",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:112.19102",
+            "type": "A",
+            "level": 112.19102,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 112.09127,
-          "high": 112.21188,
-          "low": 112.02417,
-          "close": 112.19102
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 112.19697,
+          "high": 112.21192,
+          "low": 112.07651,
+          "close": 112.1391
         },
         "levels": [
           {
@@ -34786,7 +35096,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-01T08:00:00+00:00:112.07702",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -34846,6 +35156,16 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:112.09638",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:112.19102",
+            "type": "A",
+            "level": 112.19102,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -36139,21 +36459,31 @@
             "type": "A",
             "level": 0.60071,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:0.60071",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.59951",
+            "type": "V",
+            "level": 0.59951,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.59983,
-          "high": 0.60082,
-          "low": 0.59747,
-          "close": 0.59951
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.59951,
+          "high": 0.60129,
+          "low": 0.59767,
+          "close": 0.60091
         },
         "levels": [
           {
@@ -36290,9 +36620,19 @@
             "type": "A",
             "level": 0.60071,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-10T00:00:00+00:00:0.60071",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:0.59951",
+            "type": "V",
+            "level": 0.59951,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -36457,7 +36797,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T08:00:00+00:00:0.60097",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -36467,18 +36807,28 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:0.60072",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:0.60091",
+            "type": "A",
+            "level": 0.60091,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.6008,
-          "high": 0.601,
-          "low": 0.59952,
-          "close": 0.60091
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.6009,
+          "high": 0.60104,
+          "low": 0.60047,
+          "close": 0.60073
         },
         "levels": [
           {
@@ -36638,7 +36988,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T08:00:00+00:00:0.60097",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -36648,6 +36998,16 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:0.60072",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:0.60091",
+            "type": "A",
+            "level": 0.60091,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -38500,21 +38860,31 @@
             "type": "A",
             "level": 2.00385,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:2.00385",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:2.00243",
+            "type": "V",
+            "level": 2.00243,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 2.00381,
-          "high": 2.00817,
-          "low": 1.99913,
-          "close": 2.00243
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 2.00246,
+          "high": 2.00997,
+          "low": 2.00084,
+          "close": 2.00827
         },
         "levels": [
           {
@@ -38731,9 +39101,19 @@
             "type": "A",
             "level": 2.00385,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:2.00385",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:2.00243",
+            "type": "V",
+            "level": 2.00243,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -38873,13 +39253,13 @@
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 2.0061,
-          "high": 2.00997,
-          "low": 2.00573,
-          "close": 2.00827
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 2.0083,
+          "high": 2.01091,
+          "low": 2.00806,
+          "close": 2.00891
         },
         "levels": [
           {
@@ -40032,11 +40412,11 @@
             "type": "V",
             "level": 1.29131,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:1.29131",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -40045,18 +40425,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.29288",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.29285,
-          "high": 1.29435,
-          "low": 1.29039,
-          "close": 1.29206
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.29202,
+          "high": 1.2932,
+          "low": 1.28411,
+          "close": 1.28491
         },
         "levels": [
           {
@@ -40203,11 +40583,11 @@
             "type": "V",
             "level": 1.29131,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:1.29131",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -40216,7 +40596,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:1.29288",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -40395,13 +40775,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 1.28617,
-          "high": 1.28725,
-          "low": 1.28411,
-          "close": 1.28491
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 1.28484,
+          "high": 1.28545,
+          "low": 1.28429,
+          "close": 1.28481
         },
         "levels": [
           {
@@ -41937,7 +42317,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-02T00:00:00+00:00:2.39741",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -41967,28 +42347,38 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:2.39932",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 2.40109,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:2.40109",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:2.39986",
+            "type": "V",
+            "level": 2.39986,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BULLISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 2.40105,
-          "high": 2.40749,
-          "low": 2.39569,
-          "close": 2.39986
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 2.39979,
+          "high": 2.40672,
+          "low": 2.39678,
+          "close": 2.40195
         },
         "levels": [
           {
@@ -42158,7 +42548,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-02T00:00:00+00:00:2.39741",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -42188,16 +42578,26 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-11T00:00:00+00:00:2.39932",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "A",
             "level": 2.40109,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "SELL",
-            "last_close_side": "BELOW",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "id": "A:2026-12-12T00:00:00+00:00:2.40109",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "V:2026-12-13T00:00:00+00:00:2.39986",
+            "type": "V",
+            "level": 2.39986,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -42492,7 +42892,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T00:00:00+00:00:2.40325",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -42514,16 +42914,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:2.40174",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:2.40195",
+            "type": "V",
+            "level": 2.40195,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 2.40196,
-          "high": 2.4037,
-          "low": 2.40099,
-          "close": 2.40195
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 2.40204,
+          "high": 2.40531,
+          "low": 2.40149,
+          "close": 2.40239
         },
         "levels": [
           {
@@ -42813,7 +43223,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T00:00:00+00:00:2.40325",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -42833,6 +43243,16 @@
             "role": "SELL",
             "last_close_side": "ABOVE",
             "id": "A:2026-12-14T12:00:00+00:00:2.40174",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:2.40195",
+            "type": "V",
+            "level": 2.40195,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "ABOVE",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -43749,7 +44169,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-11-20T00:00:00+00:00:0.64551",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -43759,7 +44179,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-11-22T00:00:00+00:00:0.64553",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -43886,11 +44306,11 @@
             "type": "V",
             "level": 0.65072,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:0.65072",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -43899,28 +44319,38 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.65246",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.65177,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.65177",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.65221",
+            "type": "A",
+            "level": 0.65221,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.65176,
-          "high": 0.65278,
-          "low": 0.65157,
-          "close": 0.65221
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.65222,
+          "high": 0.65398,
+          "low": 0.64499,
+          "close": 0.64589
         },
         "levels": [
           {
@@ -43940,7 +44370,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-11-20T00:00:00+00:00:0.64551",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -43950,7 +44380,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2025-11-22T00:00:00+00:00:0.64553",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -44077,11 +44507,11 @@
             "type": "V",
             "level": 0.65072,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:0.65072",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -44090,16 +44520,26 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.65246",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
             "type": "V",
             "level": 0.65177,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:0.65177",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.65221",
+            "type": "A",
+            "level": 0.65221,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -44489,13 +44929,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.64651,
-          "high": 0.6469,
-          "low": 0.64499,
-          "close": 0.64589
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.64583,
+          "high": 0.64656,
+          "low": 0.64498,
+          "close": 0.64532
         },
         "levels": [
           {
@@ -45928,11 +46368,11 @@
             "type": "V",
             "level": 1.20773,
             "formed_at": "2026-11-25T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-25T00:00:00+00:00:1.20773",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -45968,21 +46408,31 @@
             "type": "V",
             "level": 1.21045,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:1.21045",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:1.21141",
+            "type": "A",
+            "level": 1.21141,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 1.21042,
-          "high": 1.21505,
-          "low": 1.20894,
-          "close": 1.21141
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 1.21142,
+          "high": 1.21481,
+          "low": 1.20585,
+          "close": 1.20749
         },
         "levels": [
           {
@@ -46299,11 +46749,11 @@
             "type": "V",
             "level": 1.20773,
             "formed_at": "2026-11-25T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-11-25T00:00:00+00:00:1.20773",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -46339,9 +46789,19 @@
             "type": "V",
             "level": 1.21045,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:1.21045",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:1.21141",
+            "type": "A",
+            "level": 1.21141,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -46553,21 +47013,31 @@
             "type": "V",
             "level": 1.20726,
             "formed_at": "2026-12-14T12:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-14T12:00:00+00:00:1.20726",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:1.20749",
+            "type": "A",
+            "level": 1.20749,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
+          "datetime": "2026-12-14T20:00:00+00:00",
           "open": 1.20739,
-          "high": 1.20796,
-          "low": 1.20585,
-          "close": 1.20749
+          "high": 1.20911,
+          "low": 1.20608,
+          "close": 1.20665
         },
         "levels": [
           {
@@ -46774,9 +47244,19 @@
             "type": "V",
             "level": 1.20726,
             "formed_at": "2026-12-14T12:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-14T12:00:00+00:00:1.20726",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:1.20749",
+            "type": "A",
+            "level": 1.20749,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -47850,11 +48330,11 @@
             "type": "V",
             "level": 0.53552,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:0.53552",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -47863,18 +48343,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:0.53846",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.53845,
-          "high": 0.53938,
-          "low": 0.53702,
-          "close": 0.53841
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.53839,
+          "high": 0.53905,
+          "low": 0.53446,
+          "close": 0.53492
         },
         "levels": [
           {
@@ -48131,11 +48611,11 @@
             "type": "V",
             "level": 0.53552,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:0.53552",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "A",
@@ -48144,7 +48624,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-12T00:00:00+00:00:0.53846",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -48388,7 +48868,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T20:00:00+00:00:0.53477",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -48423,13 +48903,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.53546,
-          "high": 0.53572,
-          "low": 0.53446,
-          "close": 0.53492
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.5349,
+          "high": 0.53502,
+          "low": 0.53429,
+          "close": 0.53478
         },
         "levels": [
           {
@@ -48669,7 +49149,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T20:00:00+00:00:0.53477",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -49765,18 +50245,28 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T00:00:00+00:00:0.77158",
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.77425",
+            "type": "A",
+            "level": 0.77425,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.77418,
-          "high": 0.77485,
-          "low": 0.77216,
-          "close": 0.77425
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.77423,
+          "high": 0.77529,
+          "low": 0.77136,
+          "close": 0.7716
         },
         "levels": [
           {
@@ -49986,6 +50476,16 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T00:00:00+00:00:0.77158",
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:0.77425",
+            "type": "A",
+            "level": 0.77425,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -50242,16 +50742,26 @@
             "id": "A:2026-12-14T12:00:00+00:00:0.77359",
             "last_rejection_at": null,
             "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:0.7716",
+            "type": "V",
+            "level": 0.7716,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "BELOW",
+            "last_rejection_at": null,
+            "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.77349,
-          "high": 0.77361,
-          "low": 0.77136,
-          "close": 0.7716
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.77155,
+          "high": 0.77173,
+          "low": 0.77101,
+          "close": 0.77156
         },
         "levels": [
           {
@@ -50501,6 +51011,16 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-14T12:00:00+00:00:0.77359",
+            "last_rejection_at": null,
+            "breakout_count": 0
+          },
+          {
+            "id": "V:2026-12-14T16:00:00+00:00:0.7716",
+            "type": "V",
+            "level": 0.7716,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "BUY",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -51627,7 +52147,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-05T00:00:00+00:00:86.44379",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -51637,7 +52157,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-07T00:00:00+00:00:86.56176",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -51654,31 +52174,41 @@
             "type": "V",
             "level": 86.58016,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:86.58016",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 86.85414,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:86.85414",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:86.9072",
+            "type": "A",
+            "level": 86.9072,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BEARISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 86.85467,
-          "high": 87.06599,
-          "low": 86.6388,
-          "close": 86.9072
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 86.89804,
+          "high": 87.02738,
+          "low": 86.43174,
+          "close": 86.5695
         },
         "levels": [
           {
@@ -51848,7 +52378,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-05T00:00:00+00:00:86.44379",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -51858,7 +52388,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-07T00:00:00+00:00:86.56176",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -51875,19 +52405,29 @@
             "type": "V",
             "level": 86.58016,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:86.58016",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 86.85414,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:86.85414",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:86.9072",
+            "type": "A",
+            "level": 86.9072,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -52062,7 +52602,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T20:00:00+00:00:86.44136",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -52087,13 +52627,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 86.70193,
-          "high": 86.71803,
-          "low": 86.43174,
-          "close": 86.5695
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 86.56543,
+          "high": 86.58019,
+          "low": 86.43673,
+          "close": 86.52361
         },
         "levels": [
           {
@@ -52263,7 +52803,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T20:00:00+00:00:86.44136",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -53939,7 +54479,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-10-31T00:00:00+00:00:0.46453",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -53989,7 +54529,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T00:00:00+00:00:0.46353",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -53999,18 +54539,18 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.4645",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ],
         "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 0.46438,
-          "high": 0.4654,
-          "low": 0.46146,
-          "close": 0.46416
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 0.46416,
+          "high": 0.46528,
+          "low": 0.46219,
+          "close": 0.46366
         },
         "levels": [
           {
@@ -54170,7 +54710,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-10-31T00:00:00+00:00:0.46453",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -54220,7 +54760,7 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-10T00:00:00+00:00:0.46353",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           },
           {
@@ -54230,7 +54770,7 @@
             "role": "SELL",
             "last_close_side": "BELOW",
             "id": "A:2026-12-11T00:00:00+00:00:0.4645",
-            "last_rejection_at": null,
+            "last_rejection_at": "2026-12-14T00:00:00+00:00",
             "breakout_count": 0
           }
         ]
@@ -54439,13 +54979,13 @@
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 0.46471,
-          "high": 0.46471,
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 0.46362,
+          "high": 0.46374,
           "low": 0.46314,
-          "close": 0.46366
+          "close": 0.46351
         },
         "levels": [
           {
@@ -56158,31 +56698,41 @@
             "type": "V",
             "level": 186.79904,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:186.79904",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 187.03149,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:187.03149",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:187.20513",
+            "type": "A",
+            "level": 187.20513,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
-        "direction": "BULLISH",
-        "last_processed": "2026-12-13T00:00:00+00:00",
+        "direction": "BEARISH",
+        "last_processed": "2026-12-14T00:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-13T00:00:00+00:00",
-          "open": 187.03288,
-          "high": 187.8875,
-          "low": 186.72305,
-          "close": 187.20513
+          "datetime": "2026-12-14T00:00:00+00:00",
+          "open": 187.22696,
+          "high": 187.98059,
+          "low": 186.51089,
+          "close": 186.72603
         },
         "levels": [
           {
@@ -56439,19 +56989,29 @@
             "type": "V",
             "level": 186.79904,
             "formed_at": "2026-12-10T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-10T00:00:00+00:00:186.79904",
             "last_rejection_at": null,
-            "breakout_count": 0
+            "breakout_count": 1
           },
           {
             "type": "V",
             "level": 187.03149,
             "formed_at": "2026-12-12T00:00:00+00:00",
-            "role": "BUY",
-            "last_close_side": "ABOVE",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "id": "V:2026-12-12T00:00:00+00:00:187.03149",
+            "last_rejection_at": null,
+            "breakout_count": 1
+          },
+          {
+            "id": "A:2026-12-13T00:00:00+00:00:187.20513",
+            "type": "A",
+            "level": 187.20513,
+            "formed_at": "2026-12-13T00:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -56666,18 +57226,28 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:186.60322",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:186.72603",
+            "type": "A",
+            "level": 186.72603,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
         ],
         "direction": "BEARISH",
-        "last_processed": "2026-12-14T16:00:00+00:00",
+        "last_processed": "2026-12-14T20:00:00+00:00",
         "previous_candle": {
-          "datetime": "2026-12-14T16:00:00+00:00",
-          "open": 186.58113,
-          "high": 186.9205,
-          "low": 186.58113,
-          "close": 186.72603
+          "datetime": "2026-12-14T20:00:00+00:00",
+          "open": 186.7166,
+          "high": 186.76023,
+          "low": 186.53898,
+          "close": 186.67433
         },
         "levels": [
           {
@@ -56887,6 +57457,16 @@
             "role": "BUY",
             "last_close_side": "ABOVE",
             "id": "V:2026-12-14T12:00:00+00:00:186.60322",
+            "last_rejection_at": "2026-12-14T20:00:00+00:00",
+            "breakout_count": 0
+          },
+          {
+            "id": "A:2026-12-14T16:00:00+00:00:186.72603",
+            "type": "A",
+            "level": 186.72603,
+            "formed_at": "2026-12-14T16:00:00+00:00",
+            "role": "SELL",
+            "last_close_side": "BELOW",
             "last_rejection_at": null,
             "breakout_count": 0
           }
@@ -56898,14 +57478,14 @@
     "chat_id": "6772573807",
     "message_id": 4
   },
-  "last_run_utc": "2026-12-14T23:59:03.133792+00:00",
+  "last_run_utc": "2026-12-15T01:23:45.799060+00:00",
   "last_run_stats": {
-    "twelve_data_calls": 16,
+    "twelve_data_calls": 112,
     "binance_calls": 0,
-    "candles": 0,
-    "breakouts": 0,
-    "rejections": 0,
-    "changes": 0,
+    "candles": 56,
+    "breakouts": 43,
+    "rejections": 45,
+    "changes": 8,
     "conflicts": 0
   },
   "crypto": {
@@ -56924,105 +57504,1152 @@
     "UKOIL": {},
     "USOIL": {}
   },
-  "recent_events": [],
+  "recent_events": [
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:1.07638",
+      "level_type": "V",
+      "level": 1.07638,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/USD",
+      "timeframe": "D",
+      "event_key": "EUR/USD|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:1.07638|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.07898",
+      "level_type": "A",
+      "level": 1.07898,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/USD",
+      "timeframe": "D",
+      "event_key": "EUR/USD|D|REJECTION|A:2026-12-12T00:00:00+00:00:1.07898|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T12:00:00+00:00:1.07424",
+      "level_type": "V",
+      "level": 1.07424,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "EUR/USD",
+      "timeframe": "H4",
+      "event_key": "EUR/USD|H4|REJECTION|V:2026-12-14T12:00:00+00:00:1.07424|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-07T00:00:00+00:00:0.83653",
+      "level_type": "A",
+      "level": 0.83653,
+      "direction": "SELL",
+      "formed_at": "2026-12-07T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/GBP",
+      "timeframe": "D",
+      "event_key": "EUR/GBP|D|REJECTION|A:2026-12-07T00:00:00+00:00:0.83653|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-11T00:00:00+00:00:0.83484",
+      "level_type": "A",
+      "level": 0.83484,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/GBP",
+      "timeframe": "D",
+      "event_key": "EUR/GBP|D|BREAKOUT|A:2026-12-11T00:00:00+00:00:0.83484|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-04-12T00:00:00+00:00:1.66357",
+      "level_type": "A",
+      "level": 1.66357,
+      "direction": "SELL",
+      "formed_at": "2026-04-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|REJECTION|A:2026-04-12T00:00:00+00:00:1.66357|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-06-29T00:00:00+00:00:1.65898",
+      "level_type": "A",
+      "level": 1.65898,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-06-29T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|BREAKOUT|A:2026-06-29T00:00:00+00:00:1.65898|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-11-22T00:00:00+00:00:1.65752",
+      "level_type": "A",
+      "level": 1.65752,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-22T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|BREAKOUT|A:2026-11-22T00:00:00+00:00:1.65752|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-11-25T00:00:00+00:00:1.65683",
+      "level_type": "A",
+      "level": 1.65683,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-25T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|BREAKOUT|A:2026-11-25T00:00:00+00:00:1.65683|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-09T00:00:00+00:00:1.65038",
+      "level_type": "V",
+      "level": 1.65038,
+      "direction": "BUY",
+      "formed_at": "2026-12-09T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|REJECTION|V:2026-12-09T00:00:00+00:00:1.65038|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-11T00:00:00+00:00:1.6526",
+      "level_type": "V",
+      "level": 1.6526,
+      "direction": "BUY",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|REJECTION|V:2026-12-11T00:00:00+00:00:1.6526|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.6555",
+      "level_type": "A",
+      "level": 1.6555,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/AUD",
+      "timeframe": "D",
+      "event_key": "EUR/AUD|D|BREAKOUT|A:2026-12-12T00:00:00+00:00:1.6555|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-08T00:00:00+00:00:1.54802",
+      "level_type": "V",
+      "level": 1.54802,
+      "direction": "BUY",
+      "formed_at": "2026-12-08T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CAD",
+      "timeframe": "D",
+      "event_key": "EUR/CAD|D|REJECTION|V:2026-12-08T00:00:00+00:00:1.54802|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T00:00:00+00:00:1.55036",
+      "level_type": "V",
+      "level": 1.55036,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CAD",
+      "timeframe": "D",
+      "event_key": "EUR/CAD|D|BREAKOUT|V:2026-12-11T00:00:00+00:00:1.55036|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.55135",
+      "level_type": "A",
+      "level": 1.55135,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CAD",
+      "timeframe": "D",
+      "event_key": "EUR/CAD|D|REJECTION|A:2026-12-12T00:00:00+00:00:1.55135|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T08:00:00+00:00:1.54934",
+      "level_type": "V",
+      "level": 1.54934,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T08:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "EUR/CAD",
+      "timeframe": "H4",
+      "event_key": "EUR/CAD|H4|REJECTION|V:2026-12-14T08:00:00+00:00:1.54934|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-03T00:00:00+00:00:173.87787",
+      "level_type": "V",
+      "level": 173.87787,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-03T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/JPY",
+      "timeframe": "D",
+      "event_key": "EUR/JPY|D|BREAKOUT|V:2026-12-03T00:00:00+00:00:173.87787|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-06T00:00:00+00:00:173.89616",
+      "level_type": "V",
+      "level": 173.89616,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-06T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/JPY",
+      "timeframe": "D",
+      "event_key": "EUR/JPY|D|BREAKOUT|V:2026-12-06T00:00:00+00:00:173.89616|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:174.03881",
+      "level_type": "A",
+      "level": 174.03881,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/JPY",
+      "timeframe": "D",
+      "event_key": "EUR/JPY|D|REJECTION|A:2026-12-12T00:00:00+00:00:174.03881|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-09T00:00:00+00:00:0.92891",
+      "level_type": "V",
+      "level": 0.92891,
+      "direction": "BUY",
+      "formed_at": "2026-12-09T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CHF",
+      "timeframe": "D",
+      "event_key": "EUR/CHF|D|REJECTION|V:2026-12-09T00:00:00+00:00:0.92891|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-10T00:00:00+00:00:0.9317",
+      "level_type": "A",
+      "level": 0.9317,
+      "direction": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CHF",
+      "timeframe": "D",
+      "event_key": "EUR/CHF|D|REJECTION|A:2026-12-10T00:00:00+00:00:0.9317|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-12T00:00:00+00:00:0.93055",
+      "level_type": "A",
+      "level": 0.93055,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/CHF",
+      "timeframe": "D",
+      "event_key": "EUR/CHF|D|BREAKOUT|A:2026-12-12T00:00:00+00:00:0.93055|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T04:00:00+00:00:0.93099",
+      "level_type": "V",
+      "level": 0.93099,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T04:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "EUR/CHF",
+      "timeframe": "H4",
+      "event_key": "EUR/CHF|H4|REJECTION|V:2026-12-14T04:00:00+00:00:0.93099|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-12T00:00:00+00:00:2.00385",
+      "level_type": "A",
+      "level": 2.00385,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "EUR/NZD",
+      "timeframe": "D",
+      "event_key": "EUR/NZD|D|BREAKOUT|A:2026-12-12T00:00:00+00:00:2.00385|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:1.29131",
+      "level_type": "V",
+      "level": 1.29131,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/USD",
+      "timeframe": "D",
+      "event_key": "GBP/USD|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:1.29131|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.29288",
+      "level_type": "A",
+      "level": 1.29288,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/USD",
+      "timeframe": "D",
+      "event_key": "GBP/USD|D|REJECTION|A:2026-12-12T00:00:00+00:00:1.29288|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-10T00:00:00+00:00:1.98451",
+      "level_type": "A",
+      "level": 1.98451,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/AUD",
+      "timeframe": "D",
+      "event_key": "GBP/AUD|D|BREAKOUT|A:2026-12-10T00:00:00+00:00:1.98451|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-11T00:00:00+00:00:1.97954",
+      "level_type": "V",
+      "level": 1.97954,
+      "direction": "BUY",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/AUD",
+      "timeframe": "D",
+      "event_key": "GBP/AUD|D|REJECTION|V:2026-12-11T00:00:00+00:00:1.97954|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.98368",
+      "level_type": "A",
+      "level": 1.98368,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/AUD",
+      "timeframe": "D",
+      "event_key": "GBP/AUD|D|BREAKOUT|A:2026-12-12T00:00:00+00:00:1.98368|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-11-25T04:00:00+00:00:1.99066",
+      "level_type": "A",
+      "level": 1.99066,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-11-25T04:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "GBP/AUD",
+      "timeframe": "H4",
+      "event_key": "GBP/AUD|H4|BREAKOUT|A:2026-11-25T04:00:00+00:00:1.99066|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T00:00:00+00:00:1.85699",
+      "level_type": "V",
+      "level": 1.85699,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/CAD",
+      "timeframe": "D",
+      "event_key": "GBP/CAD|D|BREAKOUT|V:2026-12-11T00:00:00+00:00:1.85699|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.85889",
+      "level_type": "A",
+      "level": 1.85889,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/CAD",
+      "timeframe": "D",
+      "event_key": "GBP/CAD|D|REJECTION|A:2026-12-12T00:00:00+00:00:1.85889|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-30T00:00:00+00:00:208.02955",
+      "level_type": "V",
+      "level": 208.02955,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-11-30T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/JPY",
+      "timeframe": "D",
+      "event_key": "GBP/JPY|D|BREAKOUT|V:2026-11-30T00:00:00+00:00:208.02955|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-07T00:00:00+00:00:208.3837",
+      "level_type": "V",
+      "level": 208.3837,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-07T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/JPY",
+      "timeframe": "D",
+      "event_key": "GBP/JPY|D|BREAKOUT|V:2026-12-07T00:00:00+00:00:208.3837|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-11T00:00:00+00:00:208.46262",
+      "level_type": "V",
+      "level": 208.46262,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/JPY",
+      "timeframe": "D",
+      "event_key": "GBP/JPY|D|BREAKOUT|V:2026-12-11T00:00:00+00:00:208.46262|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-25T12:00:00+00:00:207.89234",
+      "level_type": "V",
+      "level": 207.89234,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-11-25T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "GBP/JPY",
+      "timeframe": "H4",
+      "event_key": "GBP/JPY|H4|BREAKOUT|V:2026-11-25T12:00:00+00:00:207.89234|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:1.11503",
+      "level_type": "A",
+      "level": 1.11503,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/CHF",
+      "timeframe": "D",
+      "event_key": "GBP/CHF|D|REJECTION|A:2026-12-12T00:00:00+00:00:1.11503|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-02T00:00:00+00:00:2.39741",
+      "level_type": "V",
+      "level": 2.39741,
+      "direction": "BUY",
+      "formed_at": "2026-12-02T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/NZD",
+      "timeframe": "D",
+      "event_key": "GBP/NZD|D|REJECTION|V:2026-12-02T00:00:00+00:00:2.39741|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-11T00:00:00+00:00:2.39932",
+      "level_type": "V",
+      "level": 2.39932,
+      "direction": "BUY",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/NZD",
+      "timeframe": "D",
+      "event_key": "GBP/NZD|D|REJECTION|V:2026-12-11T00:00:00+00:00:2.39932|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-12T00:00:00+00:00:2.40109",
+      "level_type": "A",
+      "level": 2.40109,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "GBP/NZD",
+      "timeframe": "D",
+      "event_key": "GBP/NZD|D|BREAKOUT|A:2026-12-12T00:00:00+00:00:2.40109|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-14T00:00:00+00:00:2.40325",
+      "level_type": "A",
+      "level": 2.40325,
+      "direction": "SELL",
+      "formed_at": "2026-12-14T00:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "GBP/NZD",
+      "timeframe": "H4",
+      "event_key": "GBP/NZD|H4|REJECTION|A:2026-12-14T00:00:00+00:00:2.40325|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2025-11-20T00:00:00+00:00:0.64551",
+      "level_type": "V",
+      "level": 0.64551,
+      "direction": "BUY",
+      "formed_at": "2025-11-20T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/USD",
+      "timeframe": "D",
+      "event_key": "AUD/USD|D|REJECTION|V:2025-11-20T00:00:00+00:00:0.64551|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2025-11-22T00:00:00+00:00:0.64553",
+      "level_type": "V",
+      "level": 0.64553,
+      "direction": "BUY",
+      "formed_at": "2025-11-22T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/USD",
+      "timeframe": "D",
+      "event_key": "AUD/USD|D|REJECTION|V:2025-11-22T00:00:00+00:00:0.64553|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:0.65072",
+      "level_type": "V",
+      "level": 0.65072,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/USD",
+      "timeframe": "D",
+      "event_key": "AUD/USD|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:0.65072|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-11T00:00:00+00:00:0.65246",
+      "level_type": "A",
+      "level": 0.65246,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/USD",
+      "timeframe": "D",
+      "event_key": "AUD/USD|D|REJECTION|A:2026-12-11T00:00:00+00:00:0.65246|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:0.65177",
+      "level_type": "V",
+      "level": 0.65177,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/USD",
+      "timeframe": "D",
+      "event_key": "AUD/USD|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:0.65177|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-04T00:00:00+00:00:0.93584",
+      "level_type": "V",
+      "level": 0.93584,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-04T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CAD",
+      "timeframe": "D",
+      "event_key": "AUD/CAD|D|BREAKOUT|V:2026-12-04T00:00:00+00:00:0.93584|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-06T00:00:00+00:00:0.93596",
+      "level_type": "V",
+      "level": 0.93596,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-06T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CAD",
+      "timeframe": "D",
+      "event_key": "AUD/CAD|D|BREAKOUT|V:2026-12-06T00:00:00+00:00:0.93596|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-11T00:00:00+00:00:0.93813",
+      "level_type": "A",
+      "level": 0.93813,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CAD",
+      "timeframe": "D",
+      "event_key": "AUD/CAD|D|REJECTION|A:2026-12-11T00:00:00+00:00:0.93813|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:0.93711",
+      "level_type": "V",
+      "level": 0.93711,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CAD",
+      "timeframe": "D",
+      "event_key": "AUD/CAD|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:0.93711|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2025-12-25T00:00:00+00:00:104.43752",
+      "level_type": "V",
+      "level": 104.43752,
+      "direction": "BUY",
+      "formed_at": "2025-12-25T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|REJECTION|V:2025-12-25T00:00:00+00:00:104.43752|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2025-12-29T00:00:00+00:00:104.50341",
+      "level_type": "V",
+      "level": 104.50341,
+      "direction": "BUY",
+      "formed_at": "2025-12-29T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|REJECTION|V:2025-12-29T00:00:00+00:00:104.50341|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2025-12-31T00:00:00+00:00:104.7395",
+      "level_type": "V",
+      "level": 104.7395,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2025-12-31T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|BREAKOUT|V:2025-12-31T00:00:00+00:00:104.7395|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-22T00:00:00+00:00:104.90806",
+      "level_type": "V",
+      "level": 104.90806,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-11-22T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|BREAKOUT|V:2026-11-22T00:00:00+00:00:104.90806|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-11T00:00:00+00:00:105.31256",
+      "level_type": "A",
+      "level": 105.31256,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|REJECTION|A:2026-12-11T00:00:00+00:00:105.31256|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:105.13011",
+      "level_type": "V",
+      "level": 105.13011,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/JPY",
+      "timeframe": "D",
+      "event_key": "AUD/JPY|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:105.13011|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-06T00:00:00+00:00:0.56075",
+      "level_type": "V",
+      "level": 0.56075,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-06T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CHF",
+      "timeframe": "D",
+      "event_key": "AUD/CHF|D|BREAKOUT|V:2026-12-06T00:00:00+00:00:0.56075|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-10T00:00:00+00:00:0.5632",
+      "level_type": "A",
+      "level": 0.5632,
+      "direction": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CHF",
+      "timeframe": "D",
+      "event_key": "AUD/CHF|D|REJECTION|A:2026-12-10T00:00:00+00:00:0.5632|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:0.56211",
+      "level_type": "V",
+      "level": 0.56211,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/CHF",
+      "timeframe": "D",
+      "event_key": "AUD/CHF|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:0.56211|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-11-25T00:00:00+00:00:1.20773",
+      "level_type": "V",
+      "level": 1.20773,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-11-25T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/NZD",
+      "timeframe": "D",
+      "event_key": "AUD/NZD|D|BREAKOUT|V:2026-11-25T00:00:00+00:00:1.20773|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:1.21045",
+      "level_type": "V",
+      "level": 1.21045,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "AUD/NZD",
+      "timeframe": "D",
+      "event_key": "AUD/NZD|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:1.21045|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-14T12:00:00+00:00:1.20726",
+      "level_type": "V",
+      "level": 1.20726,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "AUD/NZD",
+      "timeframe": "H4",
+      "event_key": "AUD/NZD|H4|BREAKOUT|V:2026-12-14T12:00:00+00:00:1.20726|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:0.53552",
+      "level_type": "V",
+      "level": 0.53552,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/USD",
+      "timeframe": "D",
+      "event_key": "NZD/USD|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:0.53552|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-12T00:00:00+00:00:0.53846",
+      "level_type": "A",
+      "level": 0.53846,
+      "direction": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/USD",
+      "timeframe": "D",
+      "event_key": "NZD/USD|D|REJECTION|A:2026-12-12T00:00:00+00:00:0.53846|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-10T20:00:00+00:00:0.53477",
+      "level_type": "V",
+      "level": 0.53477,
+      "direction": "BUY",
+      "formed_at": "2026-12-10T20:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "NZD/USD",
+      "timeframe": "H4",
+      "event_key": "NZD/USD|H4|REJECTION|V:2026-12-10T20:00:00+00:00:0.53477|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-10T00:00:00+00:00:0.77158",
+      "level_type": "V",
+      "level": 0.77158,
+      "direction": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/CAD",
+      "timeframe": "D",
+      "event_key": "NZD/CAD|D|REJECTION|V:2026-12-10T00:00:00+00:00:0.77158|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-05T00:00:00+00:00:86.44379",
+      "level_type": "V",
+      "level": 86.44379,
+      "direction": "BUY",
+      "formed_at": "2026-12-05T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/JPY",
+      "timeframe": "D",
+      "event_key": "NZD/JPY|D|REJECTION|V:2026-12-05T00:00:00+00:00:86.44379|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-07T00:00:00+00:00:86.56176",
+      "level_type": "V",
+      "level": 86.56176,
+      "direction": "BUY",
+      "formed_at": "2026-12-07T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/JPY",
+      "timeframe": "D",
+      "event_key": "NZD/JPY|D|REJECTION|V:2026-12-07T00:00:00+00:00:86.56176|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:86.58016",
+      "level_type": "V",
+      "level": 86.58016,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/JPY",
+      "timeframe": "D",
+      "event_key": "NZD/JPY|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:86.58016|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:86.85414",
+      "level_type": "V",
+      "level": 86.85414,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/JPY",
+      "timeframe": "D",
+      "event_key": "NZD/JPY|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:86.85414|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-10T20:00:00+00:00:86.44136",
+      "level_type": "V",
+      "level": 86.44136,
+      "direction": "BUY",
+      "formed_at": "2026-12-10T20:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "NZD/JPY",
+      "timeframe": "H4",
+      "event_key": "NZD/JPY|H4|REJECTION|V:2026-12-10T20:00:00+00:00:86.44136|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-10-31T00:00:00+00:00:0.46453",
+      "level_type": "A",
+      "level": 0.46453,
+      "direction": "SELL",
+      "formed_at": "2026-10-31T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/CHF",
+      "timeframe": "D",
+      "event_key": "NZD/CHF|D|REJECTION|A:2026-10-31T00:00:00+00:00:0.46453|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-10T00:00:00+00:00:0.46353",
+      "level_type": "V",
+      "level": 0.46353,
+      "direction": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/CHF",
+      "timeframe": "D",
+      "event_key": "NZD/CHF|D|REJECTION|V:2026-12-10T00:00:00+00:00:0.46353|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-11T00:00:00+00:00:0.4645",
+      "level_type": "A",
+      "level": 0.4645,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "NZD/CHF",
+      "timeframe": "D",
+      "event_key": "NZD/CHF|D|REJECTION|A:2026-12-11T00:00:00+00:00:0.4645|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-10T00:00:00+00:00:1.44081",
+      "level_type": "A",
+      "level": 1.44081,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "USD/CAD",
+      "timeframe": "D",
+      "event_key": "USD/CAD|D|BREAKOUT|A:2026-12-10T00:00:00+00:00:1.44081|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-10T00:00:00+00:00:161.67764",
+      "level_type": "A",
+      "level": 161.67764,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "USD/JPY",
+      "timeframe": "D",
+      "event_key": "USD/JPY|D|BREAKOUT|A:2026-12-10T00:00:00+00:00:161.67764|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-12T00:00:00+00:00:161.30313",
+      "level_type": "V",
+      "level": 161.30313,
+      "direction": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "USD/JPY",
+      "timeframe": "D",
+      "event_key": "USD/JPY|D|REJECTION|V:2026-12-12T00:00:00+00:00:161.30313|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-10T00:00:00+00:00:0.86552",
+      "level_type": "A",
+      "level": 0.86552,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "USD/CHF",
+      "timeframe": "D",
+      "event_key": "USD/CHF|D|BREAKOUT|A:2026-12-10T00:00:00+00:00:0.86552|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-11T00:00:00+00:00:112.25709",
+      "level_type": "A",
+      "level": 112.25709,
+      "direction": "SELL",
+      "formed_at": "2026-12-11T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "CAD/JPY",
+      "timeframe": "D",
+      "event_key": "CAD/JPY|D|REJECTION|A:2026-12-11T00:00:00+00:00:112.25709|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-12T00:00:00+00:00:112.18803",
+      "level_type": "V",
+      "level": 112.18803,
+      "direction": "BUY",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "CAD/JPY",
+      "timeframe": "D",
+      "event_key": "CAD/JPY|D|REJECTION|V:2026-12-12T00:00:00+00:00:112.18803|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-01T08:00:00+00:00:112.07702",
+      "level_type": "V",
+      "level": 112.07702,
+      "direction": "BUY",
+      "formed_at": "2026-12-01T08:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "CAD/JPY",
+      "timeframe": "H4",
+      "event_key": "CAD/JPY|H4|REJECTION|V:2026-12-01T08:00:00+00:00:112.07702|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T12:00:00+00:00:112.09638",
+      "level_type": "V",
+      "level": 112.09638,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "CAD/JPY",
+      "timeframe": "H4",
+      "event_key": "CAD/JPY|H4|REJECTION|V:2026-12-14T12:00:00+00:00:112.09638|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "A:2026-12-10T00:00:00+00:00:0.60071",
+      "level_type": "A",
+      "level": 0.60071,
+      "direction": "BUY",
+      "previous_role": "SELL",
+      "new_role": "BUY",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "CAD/CHF",
+      "timeframe": "D",
+      "event_key": "CAD/CHF|D|BREAKOUT|A:2026-12-10T00:00:00+00:00:0.60071|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "A:2026-12-14T08:00:00+00:00:0.60097",
+      "level_type": "A",
+      "level": 0.60097,
+      "direction": "SELL",
+      "formed_at": "2026-12-14T08:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "CAD/CHF",
+      "timeframe": "H4",
+      "event_key": "CAD/CHF|H4|REJECTION|A:2026-12-14T08:00:00+00:00:0.60097|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T12:00:00+00:00:0.60072",
+      "level_type": "V",
+      "level": 0.60072,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "CAD/CHF",
+      "timeframe": "H4",
+      "event_key": "CAD/CHF|H4|REJECTION|V:2026-12-14T12:00:00+00:00:0.60072|2026-12-14T20:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-10T00:00:00+00:00:186.79904",
+      "level_type": "V",
+      "level": 186.79904,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-10T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "CHF/JPY",
+      "timeframe": "D",
+      "event_key": "CHF/JPY|D|BREAKOUT|V:2026-12-10T00:00:00+00:00:186.79904|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "BREAKOUT",
+      "level_id": "V:2026-12-12T00:00:00+00:00:187.03149",
+      "level_type": "V",
+      "level": 187.03149,
+      "direction": "SELL",
+      "previous_role": "BUY",
+      "new_role": "SELL",
+      "formed_at": "2026-12-12T00:00:00+00:00",
+      "datetime": "2026-12-14T00:00:00+00:00",
+      "market": "CHF/JPY",
+      "timeframe": "D",
+      "event_key": "CHF/JPY|D|BREAKOUT|V:2026-12-12T00:00:00+00:00:187.03149|2026-12-14T00:00:00+00:00"
+    },
+    {
+      "event_type": "REJECTION",
+      "level_id": "V:2026-12-14T12:00:00+00:00:186.60322",
+      "level_type": "V",
+      "level": 186.60322,
+      "direction": "BUY",
+      "formed_at": "2026-12-14T12:00:00+00:00",
+      "datetime": "2026-12-14T20:00:00+00:00",
+      "market": "CHF/JPY",
+      "timeframe": "H4",
+      "event_key": "CHF/JPY|H4|REJECTION|V:2026-12-14T12:00:00+00:00:186.60322|2026-12-14T20:00:00+00:00"
+    }
+  ],
   "pending_rejection_alerts": [],
   "scan_errors": [
-    "EUR/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/NZD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FNZD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/NZD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FNZD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/NZD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FNZD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "EUR/NZD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=EUR%2FNZD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/USD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FUSD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/USD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FUSD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/USD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FUSD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/USD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FUSD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/AUD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FAUD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/AUD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FAUD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/AUD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FAUD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/AUD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FAUD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CAD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCAD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CAD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCAD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CAD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCAD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CAD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCAD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/NZD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FNZD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/NZD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FNZD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/NZD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FNZD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "GBP/NZD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=GBP%2FNZD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/USD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FUSD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/USD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FUSD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/USD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FUSD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/USD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FUSD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CAD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCAD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CAD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCAD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CAD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCAD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CAD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCAD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/NZD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FNZD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/NZD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FNZD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/NZD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FNZD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "AUD/NZD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=AUD%2FNZD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/USD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FUSD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/USD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FUSD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/USD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FUSD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/USD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FUSD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CAD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCAD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CAD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCAD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CAD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCAD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CAD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCAD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "NZD/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=NZD%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CAD M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCAD&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CAD W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCAD&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CAD D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCAD&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CAD H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCAD&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "USD/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=USD%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/CHF M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FCHF&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/CHF W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FCHF&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/CHF D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FCHF&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CAD/CHF H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CAD%2FCHF&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CHF/JPY M: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CHF%2FJPY&interval=1month&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CHF/JPY W: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CHF%2FJPY&interval=1week&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CHF/JPY D: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CHF%2FJPY&interval=1day&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
-    "CHF/JPY H4: 429 Client Error: Too Many Requests for url: https://api.twelvedata.com/time_series?symbol=CHF%2FJPY&interval=4h&outputsize=500&timezone=UTC&apikey=ed8a12986bd14fd5a675e3eece00e5dd",
     "BTC/USDT M: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1M&limit=500",
     "BTC/USDT W: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1w&limit=500",
     "BTC/USDT D: 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=500",
