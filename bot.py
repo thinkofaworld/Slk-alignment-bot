@@ -523,7 +523,7 @@ def dashboard(state):
     return "\n".join(lines)
 
 
-def publish_dashboard(state):
+def resolve_chat_id(state):
     tg = state["telegram"]
     chat_id = tg.get("chat_id") or CONFIGURED_CHAT_ID or discover_chat_id()
     if not chat_id:
@@ -531,6 +531,42 @@ def publish_dashboard(state):
             "No private chat found. Open your Telegram bot and send /start, "
             "then rerun the workflow."
         )
+    tg["chat_id"] = str(chat_id)
+    return str(chat_id)
+
+
+def publish_bias_change_alert(state, changes):
+    """Send one compact Telegram summary when stored timeframe biases change."""
+    if not changes:
+        print("No timeframe bias changes; no alert sent.")
+        return
+
+    chat_id = resolve_chat_id(state)
+    lines = [f"<b>TIMEFRAME BIAS CHANGES ({len(changes)})</b>", ""]
+    for item in changes[:35]:
+        old = item["old"] or "NOT ESTABLISHED"
+        new = item["new"]
+        arrow = "↑" if new == "BULLISH" else "↓"
+        lines.append(
+            f"<code>{html.escape(item['market'])} {item['timeframe']}: "
+            f"{old} → {new} {arrow}</code>"
+        )
+
+    if len(changes) > 35:
+        lines.append(f"<i>...and {len(changes) - 35} more changes.</i>")
+
+    telegram("sendMessage", {
+        "chat_id": chat_id,
+        "text": "\n".join(lines),
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    })
+    print(f"Sent one bias-change summary containing {len(changes)} change(s).")
+
+
+def publish_dashboard(state):
+    tg = state["telegram"]
+    chat_id = resolve_chat_id(state)
 
     text = dashboard(state)
     message_id = tg.get("message_id")
@@ -568,7 +604,7 @@ def publish_dashboard(state):
 # ---------------------------------------------------------------------------
 # Scan orchestration
 # ---------------------------------------------------------------------------
-def scan_market_group(state, state_key, markets, provider, stats_total, errors):
+def scan_market_group(state, state_key, markets, provider, stats_total, errors, bias_changes):
     stored_group = state.setdefault(state_key, {})
 
     for display_name, provider_symbol in markets.items():
@@ -596,10 +632,21 @@ def scan_market_group(state, state_key, markets, provider, stats_total, errors):
                     )
                     stats_total["weex_calls"] += 1
 
+                old_bias = existing.get("direction") if isinstance(existing, dict) else None
+                had_baseline = bool(existing and existing.get("last_processed"))
                 updated, stats = update_instrument(
                     existing, candles, display_name, timeframe, state
                 )
                 market_state[timeframe] = updated
+
+                new_bias = updated.get("direction")
+                if had_baseline and old_bias != new_bias and new_bias is not None:
+                    bias_changes.append({
+                        "market": display_name,
+                        "timeframe": timeframe,
+                        "old": old_bias,
+                        "new": new_bias,
+                    })
 
                 for key in (
                     "candles", "breakouts", "rejections", "changes", "conflicts"
@@ -633,22 +680,29 @@ def main():
         "conflicts": 0,
     }
     errors = []
+    bias_changes = []
 
     # Forex remains on Twelve Data; WEEX USDT perpetuals handle crypto. Oil is disabled.
     scan_market_group(
-        state, "pairs", FOREX, "twelve", stats_total, errors
+        state, "pairs", FOREX, "twelve", stats_total, errors, bias_changes
     )
     scan_market_group(
-        state, "crypto_weex", CRYPTO, "weex", stats_total, errors
+        state, "crypto_weex", CRYPTO, "weex", stats_total, errors, bias_changes
     )
 
     state["last_run_utc"] = dt_text(now_utc())
     state["last_run_stats"] = stats_total
     state["scan_errors"] = errors
 
-    # Save first so a Telegram outage does not lose market-state updates.
+    # Keep unsent alerts in state so a temporary Telegram failure can be retried.
+    pending = state.setdefault("pending_bias_changes", [])
+    pending.extend(bias_changes)
+
+    # Save market state and the alert outbox before contacting Telegram.
     save_state(state)
     publish_dashboard(state)
+    publish_bias_change_alert(state, pending)
+    state["pending_bias_changes"] = []
     save_state(state)
 
     print("\nScan completed:", stats_total)
