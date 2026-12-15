@@ -142,7 +142,6 @@ def load_state():
             "energy": {},
             "telegram": {"chat_id": CONFIGURED_CHAT_ID, "message_id": None},
             "recent_events": [],
-            "pending_rejection_alerts": [],
         }
 
     with STATE_FILE.open(encoding="utf-8") as f:
@@ -155,7 +154,8 @@ def load_state():
     state["telegram"].setdefault("chat_id", CONFIGURED_CHAT_ID)
     state["telegram"].setdefault("message_id", None)
     state.setdefault("recent_events", [])
-    state.setdefault("pending_rejection_alerts", [])
+    # Discard any queued rejection alerts left by older bot versions.
+    state.pop("pending_rejection_alerts", None)
     return state
 
 
@@ -313,8 +313,7 @@ def event_key(market, timeframe, event):
 
 def update_instrument(existing, candles, market, timeframe, state):
     """
-    Run the persistent A/V engine, update sticky timeframe bias, and queue
-    rejection alerts independently of the alignment dashboard.
+    Run the persistent A/V engine and update sticky timeframe bias.
     """
     if existing is None:
         existing = empty_instrument()
@@ -377,15 +376,9 @@ def update_instrument(existing, candles, market, timeframe, state):
     updated["active_levels"] = updated.get("levels", [])
 
     recent = state.setdefault("recent_events", [])
-    pending = state.setdefault("pending_rejection_alerts", [])
     known = {
         item.get("event_key")
         for item in recent
-        if isinstance(item, dict)
-    }
-    pending_keys = {
-        item.get("event_key")
-        for item in pending
         if isinstance(item, dict)
     }
 
@@ -402,18 +395,8 @@ def update_instrument(existing, candles, market, timeframe, state):
             recent.append(record)
             known.add(key)
 
-        # Historical rejections are logged but not sent as fresh notifications.
-        if (
-            event["event_type"] == "REJECTION"
-            and previous_last is not None
-            and event["datetime"] > previous_last
-            and key not in pending_keys
-        ):
-            pending.append(record)
-            pending_keys.add(key)
 
     state["recent_events"] = recent[-MAX_EVENT_LOG:]
-    state["pending_rejection_alerts"] = pending
     return updated, stats
 
 
@@ -447,47 +430,6 @@ def discover_chat_id():
             return str(msg["chat"]["id"])
     return None
 
-
-def format_event_time(value):
-    try:
-        return parse_dt(value).strftime("%d %b %Y %H:%M UTC")
-    except (TypeError, ValueError):
-        return str(value or "Unknown")
-
-
-def publish_rejection_alerts(state):
-    pending = state.setdefault("pending_rejection_alerts", [])
-    if not pending:
-        return
-
-    tg = state["telegram"]
-    chat_id = tg.get("chat_id") or CONFIGURED_CHAT_ID or discover_chat_id()
-    if not chat_id:
-        raise RuntimeError(
-            "No private chat found. Open your Telegram bot and send /start, "
-            "then rerun the workflow."
-        )
-    tg["chat_id"] = str(chat_id)
-
-    while pending:
-        event = pending[0]
-        text = (
-            "<b>MARKET REJECTION</b>\n"
-            f"<b>{event['market']} | {event['timeframe']}</b>\n"
-            f"Direction: <b>{event['direction']}</b>\n"
-            f"Level: <code>{event['level']}</code>\n"
-            f"Type: {event['level_type']} level\n"
-            f"Formed: {format_event_time(event.get('formed_at'))}\n"
-            f"Rejected: {format_event_time(event.get('datetime'))}"
-        )
-        telegram("sendMessage", {
-            "chat_id": chat_id,
-            "text": text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": True,
-        })
-        pending.pop(0)
-        save_state(state)
 
 
 def alignment_group(directions):
@@ -525,11 +467,11 @@ def dashboard(state):
     }
 
     market_sections = [
-        ("FOREX", state.get("pairs", {}), FOREX),
-        ("CRYPTO · WEEX USDT PERPETUALS", state.get("crypto_weex", {}), CRYPTO),
+        (state.get("pairs", {}), FOREX),
+        (state.get("crypto_weex", {}), CRYPTO),
     ]
 
-    for section_name, stored_markets, configured_markets in market_sections:
+    for stored_markets, configured_markets in market_sections:
         for display_name in configured_markets:
             market_state = stored_markets.get(display_name, {})
             directions = [
@@ -541,7 +483,7 @@ def dashboard(state):
                 ARROWS.get(direction, "—") for direction in directions
             )
             groups[group].append(
-                f"{display_name:<9} {arrows}  [{section_name}]"
+                f"{display_name:<9} {arrows}"
             )
 
     last_update = state.get("last_run_utc")
@@ -706,7 +648,6 @@ def main():
 
     # Save first so a Telegram outage does not lose market-state updates.
     save_state(state)
-    publish_rejection_alerts(state)
     publish_dashboard(state)
     save_state(state)
 
