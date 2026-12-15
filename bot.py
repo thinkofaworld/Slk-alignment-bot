@@ -14,7 +14,7 @@ from av_engine import process_candles
 # Data providers
 # ---------------------------------------------------------------------------
 TWELVE_DATA_URL = "https://api.twelvedata.com/time_series"
-BINANCE_FUTURES_KLINE_URL = "https://fapi.binance.com/fapi/v1/klines"
+WEEX_FUTURES_KLINE_URL = "https://api-contract.weex.com/capi/v3/market/klines"
 TG_URL = "https://api.telegram.org/bot{}/{}"
 STATE_FILE = Path("state.json")
 
@@ -22,7 +22,7 @@ TWELVE_DATA_KEY = os.environ["TWELVE_DATA_API_KEY"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CONFIGURED_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
-# Binance USDⓈ-M public market-data endpoints do not require an API key.
+# WEEX public futures market-data endpoints do not require an API key.
 # This scanner only reads candles; it does not place trades.
 
 # ---------------------------------------------------------------------------
@@ -59,7 +59,7 @@ FOREX = {
     "CHF/JPY": "CHF/JPY",
 }
 
-# USDⓈ-M USDT perpetual markets on Binance Futures.
+# USDT perpetual markets on WEEX Futures.
 CRYPTO = {
     "BTC/USDT": "BTCUSDT",
     "ETH/USDT": "ETHUSDT",
@@ -77,10 +77,10 @@ CRYPTO = {
 ENERGY = {}
 
 TIMEFRAMES = {
-    "M": {"twelve": ("1month", "month"), "binance": ("1M", "month")},
-    "W": {"twelve": ("1week", "week"), "binance": ("1w", "week")},
-    "D": {"twelve": ("1day", "day"), "binance": ("1d", "day")},
-    "H4": {"twelve": ("4h", "4h"), "binance": ("4h", "4h")},
+    "M": {"twelve": ("1month", "month"), "weex": (None, "month")},
+    "W": {"twelve": ("1week", "week"), "weex": ("1w", "week")},
+    "D": {"twelve": ("1day", "day"), "weex": ("1d", "day")},
+    "H4": {"twelve": ("4h", "4h"), "weex": ("4h", "4h")},
 }
 
 ARROWS = {"BULLISH": "↑", "BEARISH": "↓", None: "—"}
@@ -202,21 +202,27 @@ def fetch_twelve_data_candles(symbol, interval, kind, outputsize=500):
     return sorted(candles, key=lambda c: c["datetime"])
 
 
-def fetch_binance_candles(symbol, interval, kind, limit=500):
-    """Fetch public Binance USDⓈ-M futures klines, normalized to UTC."""
+def fetch_weex_raw_candles(symbol, interval, limit=500):
+    """Fetch public WEEX futures klines and return raw rows."""
     params = {"symbol": symbol, "interval": interval, "limit": limit}
     response = requests.get(
-        BINANCE_FUTURES_KLINE_URL, params=params, timeout=30
+        WEEX_FUTURES_KLINE_URL, params=params, timeout=30
     )
     response.raise_for_status()
     payload = response.json()
     if not isinstance(payload, list):
-        raise RuntimeError(f"Binance error ({symbol}, {interval}): {payload}")
+        raise RuntimeError(f"WEEX error ({symbol}, {interval}): {payload}")
+    if not payload:
+        raise RuntimeError(f"WEEX returned no candles for {symbol} ({interval})")
+    return payload
 
+
+def normalize_weex_rows(rows, kind):
+    """Convert WEEX kline arrays to the common completed-candle format."""
     now = now_utc()
     candles = []
-    for row in payload:
-        # Binance kline: [open time, open, high, low, close, ...]
+    for row in rows:
+        # WEEX futures kline: [open time ms, open, high, low, close, ...]
         start = datetime.fromtimestamp(int(row[0]) / 1000, tz=timezone.utc)
         if candle_end(start, kind) > now:
             continue
@@ -227,8 +233,59 @@ def fetch_binance_candles(symbol, interval, kind, limit=500):
             "low": float(row[3]),
             "close": float(row[4]),
         })
-
     return sorted(candles, key=lambda candle: candle["datetime"])
+
+
+def aggregate_monthly_from_daily(daily_candles):
+    """Build completed UTC monthly candles from daily OHLC data.
+
+    The current/incomplete month is excluded. A first partial month is also
+    excluded so its OHLC is not mistaken for a complete monthly candle.
+    """
+    now = now_utc()
+    buckets = {}
+    for candle in daily_candles:
+        start = parse_dt(candle["datetime"])
+        key = (start.year, start.month)
+        bucket = buckets.setdefault(key, {
+            "datetime": dt_text(start.replace(day=1, hour=0, minute=0, second=0, microsecond=0)),
+            "open": candle["open"],
+            "high": candle["high"],
+            "low": candle["low"],
+            "close": candle["close"],
+            "first_day": start.day,
+            "last_day": start.day,
+        })
+        bucket["high"] = max(bucket["high"], candle["high"])
+        bucket["low"] = min(bucket["low"], candle["low"])
+        bucket["close"] = candle["close"]
+        bucket["last_day"] = start.day
+
+    monthly = []
+    for (year, month), bucket in sorted(buckets.items()):
+        month_start = datetime(year, month, 1, tzinfo=timezone.utc)
+        if candle_end(month_start, "month") > now:
+            continue
+        if bucket["first_day"] != 1:
+            continue
+        # Do not require every calendar day: exchange maintenance or missing
+        # daily rows should not invalidate an otherwise complete month.
+        monthly.append({k: bucket[k] for k in ("datetime", "open", "high", "low", "close")})
+    return monthly
+
+
+def fetch_weex_candles(symbol, interval, kind, limit=500):
+    """Fetch WEEX futures candles; synthesize M candles from daily OHLC."""
+    if kind == "month":
+        rows = fetch_weex_raw_candles(symbol, "1d", limit=1000)
+        daily = normalize_weex_rows(rows, "day")
+        candles = aggregate_monthly_from_daily(daily)
+        if not candles:
+            raise RuntimeError(f"WEEX has insufficient completed daily data to build M candles for {symbol}")
+        return candles
+
+    rows = fetch_weex_raw_candles(symbol, interval, limit=limit)
+    return normalize_weex_rows(rows, kind)
 
 
 # ---------------------------------------------------------------------------
@@ -469,7 +526,7 @@ def dashboard(state):
 
     market_sections = [
         ("FOREX", state.get("pairs", {}), FOREX),
-        ("CRYPTO · BINANCE USDⓈ-M PERPETUALS", state.get("crypto", {}), CRYPTO),
+        ("CRYPTO · WEEX USDT PERPETUALS", state.get("crypto_weex", {}), CRYPTO),
     ]
 
     for section_name, stored_markets, configured_markets in market_sections:
@@ -580,7 +637,7 @@ def scan_market_group(state, state_key, markets, provider, stats_total, errors):
             if provider == "twelve":
                 interval, kind = provider_config["twelve"]
             else:
-                interval, kind = provider_config["binance"]
+                interval, kind = provider_config["weex"]
 
             if timeframe != "H4" and not timeframe_due(existing, kind):
                 continue
@@ -592,10 +649,10 @@ def scan_market_group(state, state_key, markets, provider, stats_total, errors):
                     )
                     stats_total["twelve_data_calls"] += 1
                 else:
-                    candles = fetch_binance_candles(
+                    candles = fetch_weex_candles(
                         provider_symbol, interval, kind, limit=500
                     )
-                    stats_total["binance_calls"] += 1
+                    stats_total["weex_calls"] += 1
 
                 updated, stats = update_instrument(
                     existing, candles, display_name, timeframe, state
@@ -626,7 +683,7 @@ def main():
     state = load_state()
     stats_total = {
         "twelve_data_calls": 0,
-        "binance_calls": 0,
+        "weex_calls": 0,
         "candles": 0,
         "breakouts": 0,
         "rejections": 0,
@@ -635,12 +692,12 @@ def main():
     }
     errors = []
 
-    # Forex remains on Twelve Data; Binance USDⓈ-M handles crypto. Oil is disabled.
+    # Forex remains on Twelve Data; WEEX USDT perpetuals handle crypto. Oil is disabled.
     scan_market_group(
         state, "pairs", FOREX, "twelve", stats_total, errors
     )
     scan_market_group(
-        state, "crypto", CRYPTO, "binance", stats_total, errors
+        state, "crypto_weex", CRYPTO, "weex", stats_total, errors
     )
 
     state["last_run_utc"] = dt_text(now_utc())
